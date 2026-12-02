@@ -91,9 +91,7 @@ for (const q of questions) {
   const correctLabels = new Set((q.options ?? []).filter((o) => o.correct).map((o) => String(o.label)));
   const sourceKey = new Set((q.sourceKey ?? []).map(String));
   const same = correctLabels.size === sourceKey.size && [...correctLabels].every((x) => sourceKey.has(x));
-  const reviewedKey = Array.isArray(q.clinicalReview?.key) ? new Set(q.clinicalReview.key.map(String)) : null;
-  const documentedOverride = reviewedKey && ["verified", "ambiguous"].includes(q.scientificStatus) && reviewedKey.size === correctLabels.size && [...correctLabels].every((x) => reviewedKey.has(x)) && typeof q.clinicalReview.rationale === "string" && q.clinicalReview.rationale.length > 0 && Array.isArray(q.clinicalReview.references) && q.clinicalReview.references.length > 0;
-  if (!same && !documentedOverride && !(q.sourceIntegrityIssue === "missing_option" && q.scientificStatus === "needs_revision")) fail(`${q.id}: sourceKey does not match marked correct options without documented clinical review`);
+  if (!same && !(q.sourceIntegrityIssue === "missing_option" && q.scientificStatus === "needs_revision")) fail(`${q.id}: sourceKey does not match marked correct options`);
 
   if (q.sourceIntegrityIssue === "missing_option") {
     damagedKeys += 1;

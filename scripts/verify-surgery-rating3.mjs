@@ -31,59 +31,10 @@ const figures = {
     "page": 7
   }
 };
-const expectedClinical = {
-  "general-surgery.wounds.009": "2.3.4.6.7",
-  "general-surgery.wounds.015": "2",
-  "general-surgery.wounds.018": "2",
-  "general-surgery.wounds.023": "3.4",
-  "general-surgery.wound-treatment.001": "3",
-  "general-surgery.wound-treatment.003": "1",
-  "general-surgery.wound-treatment.004": "1",
-  "general-surgery.wound-treatment.005": "1.2.3.5",
-  "general-surgery.wound-treatment.016": "1",
-  "general-surgery.wound-treatment.023": "2",
-  "general-surgery.burns.002": "3",
-  "general-surgery.burns.005": "1.3",
-  "general-surgery.burns.006": "2.4",
-  "general-surgery.burns.007": "4.5",
-  "general-surgery.burns.008": "1.3.4.5",
-  "general-surgery.burns.009": "2.3.4",
-  "general-surgery.burns.010": "4",
-  "general-surgery.burns.012": "3.5",
-  "general-surgery.burns.014": "1.5",
-  "general-surgery.burns.015": "2.3",
-  "general-surgery.burns.019": "2",
-  "general-surgery.burns.020": "1.2.3.4",
-  "general-surgery.burns.021": "4.5",
-  "general-surgery.burns.022": "3.4",
-  "general-surgery.burns.023": "1.2.4.5.6",
-  "general-surgery.burns.024": "1.2.3.5.6",
-  "general-surgery.burns.026": "2.4.5.6.7",
-  "general-surgery.burns.031": "1.2",
-  "general-surgery.burns.032": "2",
-  "general-surgery.burns.033": "1.5",
-  "general-surgery.burns.034": "3",
-  "general-surgery.electrical-cold-injury.008": "2",
-  "general-surgery.electrical-cold-injury.010": "1.2.3.5",
-  "general-surgery.electrical-cold-injury.011": "5.7",
-  "general-surgery.electrical-cold-injury.012": "2.4.5",
-  "general-surgery.electrical-cold-injury.021": "1.4",
-  "general-surgery.electrical-cold-injury.029": "3.6",
-  "general-surgery.electrical-cold-injury.030": "1.2.4.5.7.8",
-  "general-surgery.electrical-cold-injury.031": "4",
-  "general-surgery.electrical-cold-injury.034": "2.4.6",
-  "general-surgery.electrical-cold-injury.035": "1.4.7.11.12",
-  "general-surgery.electrical-cold-injury.036": "2.5.8.11.13",
-  "general-surgery.electrical-cold-injury.037": "3.6.9.10.14",
-  "general-surgery.electrical-cold-injury.038": "5.6",
-  "general-surgery.electrical-cold-injury.039": "1",
-  "general-surgery.electrical-cold-injury.040": "1",
-  "general-surgery.electrical-cold-injury.041": "1.2.4.5"
-};
 const norm=s=>s.replace(/\s+/g," ").trim();
 function hash(s){let h=2166136261;for(const c of s)h=Math.imul(h^c.codePointAt(0),16777619)>>>0;return h.toString(16).padStart(8,"0")}
 const manifest=JSON.parse(await readFile("public/content/manifest.json","utf8"));
-let total=0, illustrated=0, corrected=0;
+let total=0, illustrated=0;
 for(const [n,hashes] of Object.entries(sourceHashes)){
  const m=manifest.packages.find(x=>x.id==="general-surgery-"+n);
  assert.ok(m && m.version>=2,n);
@@ -97,8 +48,7 @@ for(const [n,hashes] of Object.entries(sourceHashes)){
   assert.equal(hash([q.prompt,...q.options.map(o=>o.text)].map(norm).join("|")),hs[i],name+" source text");
   assert.equal(q.sourceKey.join("."),ks[i],name+" PDF key");
   const actual=q.options.filter(o=>o.correct).map(o=>String(o.label)).join(".");
-  assert.equal(actual,expectedClinical[q.id]??ks[i],name+" grading");
-  if(actual!==ks[i]){corrected++;assert.ok(q.clinicalReview?.rationale && q.clinicalReview.references.length,name);}
+  assert.equal(actual,ks[i],name+" grading must match PDF");
   const f=figures[name];
   if(f){const pathname="public/content/images/general-surgery/rating3/"+name+".webp";
    assert.ok(q.image?.src?.endsWith("/"+pathname)&&!q.image.crop,name+" figure reference");
@@ -109,5 +59,5 @@ for(const [n,hashes] of Object.entries(sourceHashes)){
   total++;
  }
 }
-assert.equal(total,131);assert.equal(illustrated,4);assert.equal(corrected,11);
-console.log("[surgery-rating3] OK: "+total+" original questions, "+illustrated+" verified photos, "+corrected+" documented answer-key overrides");
+assert.equal(total,131);assert.equal(illustrated,4);
+console.log("[surgery-rating3] OK: "+total+" original questions, "+illustrated+" verified photos, "+"131/131 grading keys match the PDF");
