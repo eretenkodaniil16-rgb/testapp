@@ -30,6 +30,8 @@ jobs:
       - name: Validate content
         run: npm run validate:content
 
+      - name: Test practice session
+        run: npm run test:practice
       - name: Typecheck
         run: npm run typecheck
 

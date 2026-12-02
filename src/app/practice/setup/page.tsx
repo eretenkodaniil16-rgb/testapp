@@ -13,6 +13,7 @@ export default function PracticeSetupPage() {
   const [selectedTopics, setSelectedTopics] = useState<Set<string>>(new Set());
   const [questionCount, setQuestionCount] = useState("20");
   const [shuffle, setShuffle] = useState(true);
+  const [shuffleAnswers, setShuffleAnswers] = useState(false);
   const [scienceOnly, setScienceOnly] = useState(false);
   const [studyMode, setStudyMode] = useState<"learning" | "exam">("learning");
   const [loading, setLoading] = useState(true);
@@ -42,6 +43,7 @@ export default function PracticeSetupPage() {
       setSectionId(selectedSection?.id ?? "");
       setSelectedTopics(new Set(initialTopics));
       setStudyMode(requestedMode);
+      setShuffleAnswers(params.get("shuffleAnswers") === "1");
       setScienceOnly(params.get("science") === "1");
       setLoading(false);
     }
@@ -97,10 +99,11 @@ export default function PracticeSetupPage() {
     if (selectedTopics.size > 0) params.set("topics", [...selectedTopics].join(","));
     if (questionCount !== "all") params.set("count", questionCount);
     params.set("shuffle", shuffle ? "1" : "0");
+    params.set("shuffleAnswers", shuffleAnswers ? "1" : "0");
     if (scienceOnly) params.set("science", "1");
     if (studyMode === "exam") params.set("mode", "exam");
     return `/practice?${params.toString()}`;
-  }, [questionCount, scienceOnly, selectedTopics, shuffle, studyMode, subjectId]);
+  }, [questionCount, scienceOnly, selectedTopics, shuffle, shuffleAnswers, studyMode, subjectId]);
 
   if (loading) return <div className="page"><div className="empty-state"><h1>Загрузка…</h1><p>Подготавливаю структуру тем.</p></div></div>;
   if (!subject) return <div className="page"><div className="empty-state"><h1>Нет опубликованных дисциплин</h1><Link className="button" href="/">На главную</Link></div></div>;
@@ -131,6 +134,7 @@ export default function PracticeSetupPage() {
       <section className="setup-card setup-options-grid">
         <label className="field-label"><span>Количество вопросов</span><select value={questionCount} onChange={(event) => setQuestionCount(event.target.value)}><option value="10">10</option><option value="20">20</option><option value="50">50</option><option value="100">100</option><option value="all">Все доступные</option></select></label>
         <label className="toggle-row"><input type="checkbox" checked={shuffle} onChange={(event) => setShuffle(event.target.checked)} /><span><strong>Перемешивать вопросы</strong><small>Если выключить — порядок будет как в исходном пакете</small></span></label>
+        <label className="toggle-row"><input type="checkbox" checked={shuffleAnswers} onChange={(event) => setShuffleAnswers(event.target.checked)} /><span><strong>Перемешивать ответы</strong><small>Порядок вариантов меняется, ключи сохраняются. Зависимые от порядка задания не перемешиваются.</small></span></label>
         <label className="toggle-row science-toggle"><input type="checkbox" checked={scienceOnly} onChange={(event) => setScienceOnly(event.target.checked)} /><span><strong>Научная тренировка</strong><small>Оставить только проверенные и не отмеченные как устаревшие/неоднозначные задания</small></span></label>
       </section>
 

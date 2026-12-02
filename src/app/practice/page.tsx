@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { shuffled, prepareAttempt, displayOptionLabel, feedbackOptionLabel, type SessionQuestion } from "@/lib/practice-session.mjs";
 import { QuestionImageView } from "@/components/question-image";
 import { getAllQuestions } from "@/lib/content-repository";
 import {
@@ -22,15 +23,6 @@ import {
   readProgress,
 } from "@/lib/local-progress";
 import type { PracticeQuestion, StoredAnswer, StudyMode } from "@/types/domain";
-
-function shuffled<T>(items: T[]): T[] {
-  const next = [...items];
-  for (let i = next.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [next[i], next[j]] = [next[j], next[i]];
-  }
-  return next;
-}
 
 function cloneDraft(draft: QuestionDraft): QuestionDraft {
   return {
@@ -91,7 +83,7 @@ function OptionFeedbackList({ question, selectedIds }: { question: PracticeQuest
         return (
           <div className={`option-feedback-row ${option.correct ? "correct" : "incorrect"} ${selected ? "selected" : ""}`} key={option.id}>
             <div className="option-feedback-head">
-              <strong>{option.label}. {option.text}</strong>
+              <strong>{feedbackOptionLabel(question, option)}. {option.text}</strong>
               <span className="option-feedback-badge">{option.correct ? "Правильный" : "Неправильный"}{selected ? " · выбран" : ""}</span>
             </div>
             <p>{option.feedback || fallback}</p>
@@ -108,7 +100,7 @@ function AnswerKey({ question }: { question: PracticeQuestion }) {
     return (
       <div className="correct-answer-block">
         <strong>{correct.length > 1 ? "Правильные ответы" : "Правильный ответ"}</strong>
-        {correct.map((option) => <p key={option.id}><b>{option.label}.</b> {option.text}</p>)}
+        {correct.map((option) => <p key={option.id}><b>{feedbackOptionLabel(question, option)}.</b> {option.text}</p>)}
       </div>
     );
   }
@@ -148,7 +140,7 @@ function DraftInput({ question, draft, disabled, onChange }: { question: Practic
                 : [option.id];
               onChange({ ...draft, selectedOptionIds });
             }} disabled={disabled}>
-              <strong>{option.label}</strong><span>{option.text}</span>
+              <strong>{displayOptionLabel(question, option)}</strong><span>{option.text}</span>
             </button>
           );
         })}
@@ -197,7 +189,7 @@ function DraftInput({ question, draft, disabled, onChange }: { question: Practic
 
 function UserAnswer({ question, draft }: { question: PracticeQuestion; draft: QuestionDraft }) {
   if (question.type === "single_choice" || question.type === "multiple_choice" || question.type === "true_false") {
-    const text = question.options.filter((option) => draft.selectedOptionIds.includes(option.id)).map((option) => `${option.label}. ${option.text}`).join("; ");
+    const text = question.options.filter((option) => draft.selectedOptionIds.includes(option.id)).map((option) => `${feedbackOptionLabel(question, option)}. ${option.text}`).join("; ");
     return <p className="exam-selected"><strong>Ваш ответ:</strong> {text || "нет ответа"}</p>;
   }
   if (question.type === "text" || question.type === "number") return <p className="exam-selected"><strong>Ваш ответ:</strong> {draft.textAnswer || "нет ответа"}</p>;
@@ -207,7 +199,12 @@ function UserAnswer({ question, draft }: { question: PracticeQuestion; draft: Qu
 }
 
 export default function PracticePage() {
-  const [questions, setQuestions] = useState<PracticeQuestion[]>([]);
+  const [questions, setQuestions] = useState<SessionQuestion[]>([]);
+  const originalSession = useRef<PracticeQuestion[]>([]);
+  const shuffleAnswers = useRef(false);
+  const savingRef = useRef(false);
+  const [saving, setSaving] = useState(false);
+  const [saveError, setSaveError] = useState(false);
   const [index, setIndex] = useState(0);
   const [draft, setDraft] = useState<QuestionDraft>(cloneDraft(EMPTY_QUESTION_DRAFT));
   const [checked, setChecked] = useState(false);
@@ -228,6 +225,7 @@ export default function PracticePage() {
       const countRaw = Number(params.get("count"));
       const limit = Number.isInteger(countRaw) && countRaw > 0 ? countRaw : null;
       const shouldShuffle = params.get("shuffle") !== "0";
+      const shouldShuffleAnswers = params.get("shuffleAnswers") === "1";
       const scienceOnly = params.get("science") === "1";
 
       const allQuestions = await getAllQuestions();
@@ -255,7 +253,9 @@ export default function PracticePage() {
 
       if (!cancelled) {
         setMode(nextMode);
-        setQuestions(nextQuestions);
+        originalSession.current = nextQuestions;
+        shuffleAnswers.current = shouldShuffleAnswers;
+        setQuestions(prepareAttempt(nextQuestions, shouldShuffleAnswers));
         setLoading(false);
       }
     }
@@ -266,12 +266,38 @@ export default function PracticePage() {
   const question = questions[index];
 
   async function checkAnswer() {
-    if (!question || checked || mode === "exam" || !isDraftComplete(question, draft)) return;
-    const correct = isDraftCorrect(question, draft);
-    await appendAnswer(toStoredAnswer(question, draft, correct, new Date().toISOString(), mode));
-    setWasCorrect(correct);
-    if (correct) setSessionCorrect((value) => value + 1);
-    setChecked(true);
+    if (!question || checked || savingRef.current || mode === "exam" || !isDraftComplete(question, draft)) return;
+    savingRef.current = true;
+    setSaving(true);
+    setSaveError(false);
+    try {
+      const correct = isDraftCorrect(question, draft);
+      await appendAnswer(toStoredAnswer(question, draft, correct, new Date().toISOString(), mode));
+      setWasCorrect(correct);
+      if (correct) setSessionCorrect((value) => value + 1);
+      setChecked(true);
+    } catch {
+      setSaveError(true);
+    } finally {
+      savingRef.current = false;
+      setSaving(false);
+    }
+  }
+
+  function repeatSession() {
+    if (!finished || savingRef.current || originalSession.current.length === 0) return;
+    // Replay the actual completed selection, not the changing mistake/review pool.
+    // Keep question order and mode; rerandomize only answer options when enabled.
+    setQuestions(prepareAttempt(originalSession.current, shuffleAnswers.current));
+    setIndex(0);
+    setDraft(cloneDraft(EMPTY_QUESTION_DRAFT));
+    setChecked(false);
+    setWasCorrect(false);
+    setSessionCorrect(0);
+    setExamDrafts({});
+    setSaveError(false);
+    setFinished(false);
+    window.scrollTo(0, 0);
   }
 
   function resetForNext() {
@@ -290,7 +316,7 @@ export default function PracticePage() {
   }
 
   async function saveExamAnswer() {
-    if (!question || mode !== "exam" || !isDraftComplete(question, draft)) return;
+    if (!question || savingRef.current || mode !== "exam" || !isDraftComplete(question, draft)) return;
     const nextDrafts = { ...examDrafts, [question.id]: cloneDraft(draft) };
     setExamDrafts(nextDrafts);
 
@@ -305,9 +331,19 @@ export default function PracticePage() {
       return toStoredAnswer(item, itemDraft, isDraftCorrect(item, itemDraft), answeredAt, "exam");
     });
     const score = storedAnswers.filter((answer) => answer.correct).length;
-    await appendAnswers(storedAnswers);
-    setSessionCorrect(score);
-    setFinished(true);
+    savingRef.current = true;
+    setSaving(true);
+    setSaveError(false);
+    try {
+      await appendAnswers(storedAnswers);
+      setSessionCorrect(score);
+      setFinished(true);
+    } catch {
+      setSaveError(true);
+    } finally {
+      savingRef.current = false;
+      setSaving(false);
+    }
   }
 
   if (loading) return <div className="page"><div className="empty-state"><h1>Загрузка…</h1><p>Подготавливаю выбранный набор вопросов.</p></div></div>;
@@ -331,7 +367,7 @@ export default function PracticePage() {
           <p className="eyebrow">{modeTitle(mode)} ЗАВЕРШЁН</p>
           <h1>{sessionCorrect} / {questions.length}</h1>
           <p>Точность: {percent}%. Результат сохранён только на этом устройстве.</p>
-          <div className="finish-actions"><Link className="button" href="/statistics">Открыть статистику</Link><Link className="button button-secondary" href="/practice/setup">Новая тренировка</Link></div>
+          <div className="finish-actions"><button type="button" className="button" onClick={repeatSession}>{mode === "exam" ? "Повторить экзамен" : "Повторить тренировку"}</button><Link className="button button-secondary" href="/statistics">Открыть статистику</Link><Link className="button button-secondary" href="/practice/setup">Новая тренировка</Link></div>
         </div>
 
         {mode === "exam" && (
@@ -377,7 +413,7 @@ export default function PracticePage() {
         {question.sourceQuestionNumber && <p className="source-question-number">Исходный вопрос №{question.sourceQuestionNumber}</p>}
         <h2>{question.prompt}</h2>
         <QuestionImageView image={question.image} />
-        <DraftInput question={question} draft={draft} disabled={checked} onChange={setDraft} />
+        <DraftInput question={question} draft={draft} disabled={checked || saving} onChange={setDraft} />
       </section>
 
       {mode !== "exam" && checked && (
@@ -390,11 +426,12 @@ export default function PracticePage() {
         </section>
       )}
 
+      {saveError && <p className="info-card" role="alert">Не удалось сохранить ответ. Повторите попытку.</p>}
       <div className="sticky-actions">
         {mode === "exam"
-          ? <button className="button" onClick={() => void saveExamAnswer()} disabled={!complete}>{index + 1 === questions.length ? "Завершить экзамен" : "Сохранить и дальше"}</button>
+          ? <button className="button" onClick={() => void saveExamAnswer()} disabled={!complete || saving}>{index + 1 === questions.length ? "Завершить экзамен" : "Сохранить и дальше"}</button>
           : !checked
-            ? <button className="button" onClick={() => void checkAnswer()} disabled={!complete}>Проверить ответ</button>
+            ? <button className="button" onClick={() => void checkAnswer()} disabled={!complete || saving}>Проверить ответ</button>
             : <button className="button" onClick={nextQuestion}>Следующий вопрос</button>}
       </div>
     </div>

@@ -63,3 +63,7 @@ See `docs/architecture.md`, `docs/storage.md`, `docs/content-format.md` and `doc
 ## Next milestone
 
 Expand question types to case, matching, ordering, text and numeric answers, then strengthen offline package management and install UX.
+
+## Repeat and shuffle answers
+
+After a completed practice session or exam, **Повторить тренировку / Повторить экзамен** starts a clean attempt with the exact same questions, order and mode. Existing progress stays saved. The optional **Перемешивать ответы** setting randomizes choice answers independently for each attempt, using sequential display labels while preserving original option IDs, source keys and text. Position-dependent answers and non-choice tasks retain their source order. The source bank and PDF keys are not modified.

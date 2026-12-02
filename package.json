@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "validate:content": "node scripts/validate-content.mjs"
+    "validate:content": "node scripts/validate-content.mjs",
+    "test:practice": "node --experimental-strip-types --test scripts/test-practice-session.mjs"
   },
   "dependencies": {
     "next": "16.3.4",
