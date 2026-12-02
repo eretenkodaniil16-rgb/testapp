@@ -2,7 +2,7 @@ name: Content CI
 
 on:
   push:
-    branches: [content-live, "content/surgery-ranking2-*"]
+    branches: [content-live, "content/surgery-ranking2-*", "content/surgery-ranking3-*"]
     paths:
       - "public/content/**"
       - "src/**"
@@ -10,6 +10,7 @@ on:
       - "scripts/audit-pharmacology-source.mjs"
       - "scripts/audit-general-surgery-source.mjs"
       - "scripts/verify-surgery-rating2-figures.mjs"
+      - "scripts/verify-surgery-rating3.mjs"
       - ".github/workflows/content-ci.yml"
   workflow_dispatch:
 
@@ -29,6 +30,8 @@ jobs:
         run: node scripts/audit-general-surgery-source.mjs
       - name: Verify source images for rating 2
         run: node scripts/verify-surgery-rating2-figures.mjs
+      - name: Verify rating 3 source text, answers and photos
+        run: node scripts/verify-surgery-rating3.mjs
       - name: Typecheck
         run: npm run typecheck
       - name: Production build

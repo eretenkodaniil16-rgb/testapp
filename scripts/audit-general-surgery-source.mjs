@@ -91,7 +91,9 @@ for (const q of questions) {
   const correctLabels = new Set((q.options ?? []).filter((o) => o.correct).map((o) => String(o.label)));
   const sourceKey = new Set((q.sourceKey ?? []).map(String));
   const same = correctLabels.size === sourceKey.size && [...correctLabels].every((x) => sourceKey.has(x));
-  if (!same && !(q.sourceIntegrityIssue === "missing_option" && q.scientificStatus === "needs_revision")) fail(`${q.id}: sourceKey does not match marked correct options`);
+  const reviewedKey = Array.isArray(q.clinicalReview?.key) ? new Set(q.clinicalReview.key.map(String)) : null;
+  const documentedOverride = reviewedKey && ["verified", "ambiguous"].includes(q.scientificStatus) && reviewedKey.size === correctLabels.size && [...correctLabels].every((x) => reviewedKey.has(x)) && typeof q.clinicalReview.rationale === "string" && q.clinicalReview.rationale.length > 0 && Array.isArray(q.clinicalReview.references) && q.clinicalReview.references.length > 0;
+  if (!same && !documentedOverride && !(q.sourceIntegrityIssue === "missing_option" && q.scientificStatus === "needs_revision")) fail(`${q.id}: sourceKey does not match marked correct options without documented clinical review`);
 
   if (q.sourceIntegrityIssue === "missing_option") {
     damagedKeys += 1;
@@ -108,7 +110,7 @@ for (const q of questions) {
 }
 
 if (damagedKeys !== 1) fail(`expected exactly 1 remaining damaged source key, found ${damagedKeys}`);
-if (imageCount !== 125) fail(`expected 125 illustrated questions, found ${imageCount}`);
+if (imageCount !== 126) fail(`expected 126 illustrated questions, found ${imageCount}`);
 if (missingFigureQuestions !== 4) fail(`expected 4 questions with missing source figures, found ${missingFigureQuestions}`);
 
 console.log(`[general-surgery-audit] OK: ${questions.length} questions, ${byTopic.size} topics, ${imageCount} illustrated, ${damagedKeys} damaged keys, ${missingFigureQuestions} missing source figures`);
