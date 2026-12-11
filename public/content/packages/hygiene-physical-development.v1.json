@@ -1,0 +1,1541 @@
+{
+  "schemaVersion": 1,
+  "id": "hygiene-physical-development",
+  "version": 1,
+  "subject": {
+    "id": "hygiene",
+    "title": "Гигиена"
+  },
+  "sections": [
+    {
+      "id": "hygiene-children-adolescents",
+      "title": "Гигиена детей и подростков",
+      "topics": [
+        {
+          "id": "hygiene-physical-development",
+          "title": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "hygiene.physical-development.001",
+      "revisionId": "hygiene.physical-development.001-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Какая болезнь имеет наибольшую зависимость от социальных условий?",
+      "explanation": "Туберкулёз тесно связан с социально-бытовыми условиями.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "корь",
+          "correct": false
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "оспа",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "грипп",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "туберкулёз",
+          "correct": true
+        }
+      ],
+      "sourceQuestionNumber": 1,
+      "sourcePage": 1,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.002",
+      "revisionId": "hygiene.physical-development.002-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Как называется дисциплина, изучающая влияние условий воспитания и обучения на здоровье подрастающего поколения?",
+      "explanation": "Гигиена детей и подростков изучает влияние среды, воспитания и обучения на здоровье.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "социальная гигиена",
+          "correct": false
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "гигиена детей и подростков",
+          "correct": true
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "школьная гигиена",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "такой дисциплины нет.",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 2,
+      "sourcePage": 1,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.003",
+      "revisionId": "hygiene.physical-development.003-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Что является критерием подбора размеров мебели для ребёнка в детском учреждении?",
+      "explanation": "Мебель подбирают по ростовой группе.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "возраст ребёнка",
+          "correct": false
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "социальное положение ребёнка",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "рост ребёнка",
+          "correct": true
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "форма ног и состояние свода стопы ребёнка.",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 3,
+      "sourcePage": 1,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.004",
+      "revisionId": "hygiene.physical-development.004-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Какое из перечисленных требований к пище является характерным для питания растущего организма ребёнка?",
+      "explanation": "В традиционной учебной формулировке учитываются дополнительные потребности роста; 10% не универсальная современная норма.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "суточная калорийность должна превышать на 10% суточные энергетические траты",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "суточная калорийность должна соответствовать энергетическим тратам",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "суточная калорийность должна быть на 10% ниже энергетических трат",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "среди представленных ответов правильного ответа нет.",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 4,
+      "sourcePage": 1,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.005",
+      "revisionId": "hygiene.physical-development.005-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Какой термин определяет явление ускорения процесса роста и развития и стабилизацию его в более ранние сроки при абсолютном повышении конечных физических показателей?",
+      "explanation": "Это акселерация.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "асинхронное физическое развитие",
+          "correct": false
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "акселерация физического развития",
+          "correct": true
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "темп физического развития",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "дисгармонизация физического развития.",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 5,
+      "sourcePage": 1,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.006",
+      "revisionId": "hygiene.physical-development.006-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Как называются показатели, характеризующие размеры тела человека?",
+      "explanation": "Соматометрия — измерение размеров тела.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "соматоскопические",
+          "correct": false
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "соматометрические",
+          "correct": true
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "физиометрические",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "метрологические.",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 6,
+      "sourcePage": 1,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.007",
+      "revisionId": "hygiene.physical-development.007-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "multiple_choice",
+      "prompt": "В чём главное значение данных, характеризующих физическое развитие детей и подростков?",
+      "explanation": "Физическое развитие — показатель здоровья и условий жизни. Мониторинг акселерации также возможен, но вопрос о главном значении; ключ кафедры отсутствует.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "эти данные отражают общий уровень социально-экономических условий жизни населения",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "служат показателем здоровья",
+          "correct": true
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "определяют качественные изменения функций отдельных органов, систем и всего организма",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "позволяют следить за темпом акселерации.",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 7,
+      "sourcePage": 1,
+      "sourceFormat": "multiple_choice",
+      "scientificStatus": "ambiguous",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.008",
+      "revisionId": "hygiene.physical-development.008-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Какими точками тела должен касаться человек вертикальной планки ростомера при измерении роста стоя?",
+      "explanation": "В распространённой отечественной методике — три точки; положение головы задаётся отдельно. Некоторые протоколы допускают касание затылком.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "пятками и ягодицами",
+          "correct": false
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "ягодицами и межлопаточной областью",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "пятками и затылком",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "пятками, ягодицами, межлопаточной областью и затылком",
+          "correct": false
+        },
+        {
+          "id": "5",
+          "label": "д",
+          "text": "пятками, ягодицами и межлопаточной областью.",
+          "correct": true
+        }
+      ],
+      "sourceQuestionNumber": 8,
+      "sourcePage": 1,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "ambiguous",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.009",
+      "revisionId": "hygiene.physical-development.009-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "С какого возраста измерение окружности грудной клетки у мальчиков и девочек производится по разным методикам?",
+      "explanation": "Различие связано с развитием молочных желёз.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "с 5-ти лет",
+          "correct": false
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "с семи лет",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "с 15-ти лет",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "с начала появления вторичных половых признаков.",
+          "correct": true
+        }
+      ],
+      "sourceQuestionNumber": 9,
+      "sourcePage": 1,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.010",
+      "revisionId": "hygiene.physical-development.010-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "multiple_choice",
+      "prompt": "Укажите точки, по которым проходит сантиметровая лента при измерении окружности грудной клетки у женщин",
+      "explanation": "Сзади — нижние углы лопаток; спереди в традиционной методике — над молочными железами на уровне IV ребра. Ключ кафедры не представлен.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "на уровне нижних углов лопаток",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "над молочной железой",
+          "correct": true
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "под молочной железой",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "на уровне прикрепления 4 ребра к грудине",
+          "correct": true
+        },
+        {
+          "id": "5",
+          "label": "д",
+          "text": "на уровне прикрепления 5 ребра к грудине.",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 10,
+      "sourcePage": 1,
+      "sourceFormat": "multiple_choice",
+      "scientificStatus": "ambiguous",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.011",
+      "revisionId": "hygiene.physical-development.011-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Как должны располагаться руки при измерении грудной клетки",
+      "explanation": "При отсчёте руки опущены; для наложения ленты могут быть подняты.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "руки должны отклоняться в стороны под углом 45 к горизонтали",
+          "correct": false
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "руки должны быть подняты в стороны до горизонтального положения",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "руки должны свисать вдоль туловища",
+          "correct": true
+        }
+      ],
+      "sourceQuestionNumber": 11,
+      "sourcePage": 1,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.012",
+      "revisionId": "hygiene.physical-development.012-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Инструкция. Перечислите какие методы относятся к исследованию физического развитию ДиП (А) и какие к оценке физического развития ДиП (Б)",
+      "explanation": "Исследование включает сбор признаков, оценка — сравнение с нормативами.",
+      "options": [
+        {
+          "id": "1",
+          "label": "1",
+          "text": "А — соматометрия, соматоскопия, физиометрия; Б — метод сигмальных отклонений, шкалы регрессии, центильный метод, комплексная оценка",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "2",
+          "text": "А — шкалы регрессии и центильный метод; Б — соматометрия и физиометрия",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "3",
+          "text": "А — только соматоскопия; Б — только измерение роста",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 12,
+      "sourcePage": 1,
+      "sourceFormat": "text_adapted_to_choice",
+      "scientificStatus": "needs_revision",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован. Исходная формулировка сохранена; варианты ответа составлены для поддерживаемого режима тренировки."
+    },
+    {
+      "id": "hygiene.physical-development.013",
+      "revisionId": "hygiene.physical-development.013-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Инструкция. Сопоставьте методы оценки физического развития ДиП и их характеристики\n1 – метод сигмальных отклонений\n2 – шкалы регрессии\n3 – центильный метод\nА – учитывается корреляционная зависимость между основными показателями физического развития\nБ- графическое изображение основных показателей физического развития с индивидуальной их оценкой\nВ – учитывается процент распределения частоты встречаемости данного признака",
+      "explanation": "Сигмальные отклонения изображают профилем; регрессия учитывает связи, центильный метод — положение в распределении.",
+      "options": [
+        {
+          "id": "1",
+          "label": "1",
+          "text": "1 – Б; 2 – А; 3 – В",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "2",
+          "text": "1 – А; 2 – В; 3 – Б",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "3",
+          "text": "1 – В; 2 – Б; 3 – А",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "4",
+          "text": "1 – Б; 2 – В; 3 – А",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 13,
+      "sourcePage": 1,
+      "sourceFormat": "matching_adapted_to_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован. Исходная формулировка сохранена; варианты ответа составлены для поддерживаемого режима тренировки."
+    },
+    {
+      "id": "hygiene.physical-development.014",
+      "revisionId": "hygiene.physical-development.014-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Инструкция. Перечислите оценочные показатели используемые для оценки физического состояния индивидуума________",
+      "explanation": "Перечень зависит от кафедральной методики; приведены распространённые оценочные показатели, а не утверждённый ключ.",
+      "options": [
+        {
+          "id": "1",
+          "label": "1",
+          "text": "индекс массы тела, индекс пропорциональности, жизненный индекс, силовой индекс, показатель крепости телосложения (Пинье), адаптационный потенциал системы кровообращения",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "2",
+          "text": "только температура тела и частота дыхания",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "3",
+          "text": "только рост и календарный возраст",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 14,
+      "sourcePage": 1,
+      "sourceFormat": "text_adapted_to_choice",
+      "scientificStatus": "needs_revision",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован. Исходная формулировка сохранена; варианты ответа составлены для поддерживаемого режима тренировки."
+    },
+    {
+      "id": "hygiene.physical-development.015",
+      "revisionId": "hygiene.physical-development.015-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Какое явление, обусловленное загрязнением атмосферного воздуха, служит интегральным показателем степени опасности загрязнения?",
+      "explanation": "Интегральный показатель — состояние здоровья населения.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "повышенное выпадение осадков",
+          "correct": false
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "снижение прозрачности атмосферы",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "снижение уровня здоровья населения",
+          "correct": true
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "снижение напряжённости ультрафиолетовой радиации.",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 15,
+      "sourcePage": 2,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.016",
+      "revisionId": "hygiene.physical-development.016-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "К какой группе показателей (признаков), характеризующих физическое развитие, относятся мышечная сила, жизненная ёмкость лёгких, частота сердечных сокращений, артериальное давление?",
+      "explanation": "Это функциональные (физиометрические) показатели.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "соматометрические показатели",
+          "correct": false
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "соматоскопические",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "физиометрические",
+          "correct": true
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "интегральные.",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 16,
+      "sourcePage": 2,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.017",
+      "revisionId": "hygiene.physical-development.017-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "К какой группе показателей (признаков), характеризующих физическое развитие, относятся рост, масса тела, окружность грудной клетки?",
+      "explanation": "Это измеряемые размеры тела.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "соматоскопические",
+          "correct": false
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "соматометрические",
+          "correct": true
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "физиометрические",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "интегральные.",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 17,
+      "sourcePage": 2,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.018",
+      "revisionId": "hygiene.physical-development.018-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "К какой группе показателей (признаков), характеризующих физическое развитие, относятся цвет видимых слизистых, характер жироотложения, форма грудной клетки, вторичные половые признаки?",
+      "explanation": "Эти признаки оценивают при осмотре.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "соматоскопические",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "соматометрические",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "физиометрические",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "интегральные",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 18,
+      "sourcePage": 2,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.019",
+      "revisionId": "hygiene.physical-development.019-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Как называется комплекс морфологических, физиологических и других свойств и особенностей в развитии организма, который отличает тот или иной коллектив или отдельное лицо этого коллектива от других ему подобных?",
+      "explanation": "Это определение физического развития.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "антропометрический паспорт",
+          "correct": false
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "физическое развитие",
+          "correct": true
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "медицинская карта",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "физический статус.",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 19,
+      "sourcePage": 2,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.020",
+      "revisionId": "hygiene.physical-development.020-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Антропометрический метод изучения физического развития слагается из:",
+      "explanation": "Комплексное исследование включает все три группы методов.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "соматометрии и соматоскопии",
+          "correct": false
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "соматоскопии и физиометрии",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "соматометрии и физиометрии",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "соматометрии, физиометрии и соматоскопии.",
+          "correct": true
+        }
+      ],
+      "sourceQuestionNumber": 20,
+      "sourcePage": 2,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.021",
+      "revisionId": "hygiene.physical-development.021-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "multiple_choice",
+      "prompt": "Укажите признаки, которые являются необходимым минимумом при оценке физического развития человека.",
+      "explanation": "В традиционной учебной антропометрии минимальный набор — рост, масса, окружность груди.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "окружность головы",
+          "correct": false
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "ширина плеч",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "окружность грудной клетки",
+          "correct": true
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "рост",
+          "correct": true
+        },
+        {
+          "id": "5",
+          "label": "д",
+          "text": "масса тела",
+          "correct": true
+        },
+        {
+          "id": "6",
+          "label": "е",
+          "text": "размеры таза",
+          "correct": false
+        },
+        {
+          "id": "7",
+          "label": "ж",
+          "text": "окружность бедра.",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 21,
+      "sourcePage": 2,
+      "sourceFormat": "multiple_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.022",
+      "revisionId": "hygiene.physical-development.022-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Антропометрические измерения в изучаемом коллективе должны охватывать определённое число детей, а именно:",
+      "explanation": "Для построения региональных центильных таблиц применяется ориентир не менее 100 в каждой возрастно-половой группе; в иных методиках требования могут различаться.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "не менее 100",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "не менее 200",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "не менее 300",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "не менее 400",
+          "correct": false
+        },
+        {
+          "id": "5",
+          "label": "д",
+          "text": "не менее 500.",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 22,
+      "sourcePage": 2,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "ambiguous",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.023",
+      "revisionId": "hygiene.physical-development.023-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "multiple_choice",
+      "prompt": "Укажите точки, по которым проходит сантиметровая лента при измерении окружности грудной клетки у мужчин.",
+      "explanation": "Сзади — под нижними углами лопаток, спереди — по нижнему краю околососковых кружков.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "на уровне нижних углов лопаток",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "на уровне верхнего сегмента пигментированного околососкового кружка",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "на уровне нижнего сегмента пигментированного околососкового кружка",
+          "correct": true
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "по центру пигментированного околососкового кружка.",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 23,
+      "sourcePage": 2,
+      "sourceFormat": "multiple_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.024",
+      "revisionId": "hygiene.physical-development.024-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Оценку физического развития производят на основе?",
+      "explanation": "Индивидуальные показатели сопоставляют с возрастно-половыми нормативами.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "расчёта сред арифметического показателя",
+          "correct": false
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "сопоставление индивидуальных показателей со средними нормами развития данной возрастно-половой группы",
+          "correct": true
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "расчёта по специальным формулам.",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 24,
+      "sourcePage": 2,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.025",
+      "revisionId": "hygiene.physical-development.025-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "multiple_choice",
+      "prompt": "Методы оценки физического развития детей и подростков?",
+      "explanation": "Все перечисленные методы используются.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "сигмальных отклонений",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "шкалы регрессии",
+          "correct": true
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "центильный метод",
+          "correct": true
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "комплексная оценка ФР.",
+          "correct": true
+        }
+      ],
+      "sourceQuestionNumber": 25,
+      "sourcePage": 2,
+      "sourceFormat": "multiple_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.026",
+      "revisionId": "hygiene.physical-development.026-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "В центильном методе величину наблюдаемого признака считают средней, типичной, если она находится в пределах центилей",
+      "explanation": "Средний диапазон — 25–75-й центили.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "3-10",
+          "correct": false
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "25-50",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "25-75",
+          "correct": true
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "75-90.",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 26,
+      "sourcePage": 2,
+      "sourceFormat": "single_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.027",
+      "revisionId": "hygiene.physical-development.027-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "multiple_choice",
+      "prompt": "К оценочным показателям физического состояния относятся?",
+      "explanation": "ИМТ, индекс пропорциональности и силовой индекс — стандартные показатели. Термин «индекс динамики роста тела» в данной методике требует уточнения.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "индекс массы тела",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "индекс пропорциональности",
+          "correct": true
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "индекс динамики роста тела",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "г",
+          "text": "силовой индекс.",
+          "correct": true
+        }
+      ],
+      "sourceQuestionNumber": 27,
+      "sourcePage": 2,
+      "sourceFormat": "multiple_choice",
+      "scientificStatus": "ambiguous",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.028",
+      "revisionId": "hygiene.physical-development.028-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "multiple_choice",
+      "prompt": "Балльная методика оценки физического состояния С.А. Душанина позволяет?",
+      "explanation": "Балльная оценка даёт общий уровень и позволяет выделить факторы его снижения; крепость телосложения оценивают отдельно.",
+      "options": [
+        {
+          "id": "1",
+          "label": "а",
+          "text": "по сумме набранных баллов оценить физическое состояние",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "б",
+          "text": "оценить показатель крепости телосложения",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "в",
+          "text": "выявить показатели, которые приводят к потере баллов и тем самым воздействовать на причину.",
+          "correct": true
+        }
+      ],
+      "sourceQuestionNumber": 28,
+      "sourcePage": 2,
+      "sourceFormat": "multiple_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован."
+    },
+    {
+      "id": "hygiene.physical-development.029",
+      "revisionId": "hygiene.physical-development.029-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Инструкция. Сопоставьте группы показателей (признаков) физического развития ДиП и показателей, которые к ним относятся\nА – стоматоскопические показатели\nБ – соматометрические показатели\nВ – физеометрические показатели\n1 – рост\n2 – мышечная сила\n3 – форма стопы\n4 – окружность грудной клетки\n5 – масса тела\n6 – жизненная ёмкость легких\n7 – степень развития мускулатуры",
+      "explanation": "Соматоскопические — форма стопы и развитие мускулатуры; соматометрические — рост, окружность, масса; физиометрические — сила и ЖЕЛ. Опечатки в названиях групп сохранены.",
+      "options": [
+        {
+          "id": "1",
+          "label": "1",
+          "text": "А – 3, 7; Б – 1, 4, 5; В – 2, 6",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "2",
+          "text": "А – 2, 6; Б – 1, 4, 5; В – 3, 7",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "3",
+          "text": "А – 1, 4, 5; Б – 3, 7; В – 2, 6",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "4",
+          "text": "А – 3, 6; Б – 1, 2, 5; В – 4, 7",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 29,
+      "sourcePage": 2,
+      "sourceFormat": "matching_adapted_to_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован. Исходная формулировка сохранена; варианты ответа составлены для поддерживаемого режима тренировки."
+    },
+    {
+      "id": "hygiene.physical-development.030",
+      "revisionId": "hygiene.physical-development.030-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Инструкция. Перечислите какие показатели оцениваются в баллах при исследовании физического состояния индивидуума по методике С.А. Душанина________",
+      "explanation": "В восьмикомпонентном варианте учитывают возраст, массу, АД, ЧСС, восстановление после нагрузки, курение, алкоголь и аэробные нагрузки.",
+      "options": [
+        {
+          "id": "1",
+          "label": "1",
+          "text": "возраст, масса тела, артериальное давление, пульс в покое, восстановление пульса после нагрузки, курение, употребление алкоголя, регулярность аэробных тренировок",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "2",
+          "text": "рост, окружность головы, форма стопы, цвет слизистых",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "3",
+          "text": "только жизненная ёмкость лёгких и мышечная сила",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 30,
+      "sourcePage": 3,
+      "sourceFormat": "text_adapted_to_choice",
+      "scientificStatus": "needs_revision",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован. Исходная формулировка сохранена; варианты ответа составлены для поддерживаемого режима тренировки."
+    },
+    {
+      "id": "hygiene.physical-development.031",
+      "revisionId": "hygiene.physical-development.031-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Инструкция. Закончите предложение. Ведущим гигиеническим требованием для возможного поддержания физиологически рациональной позы ребенка является соответствие размеров мебели ________ и ________ тела ребенка",
+      "explanation": "Размеры мебели должны соответствовать росту и пропорциям тела.",
+      "options": [
+        {
+          "id": "1",
+          "label": "1",
+          "text": "росту и пропорциям",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "2",
+          "text": "массе и температуре",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "3",
+          "text": "возрасту и цвету кожных покровов",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 31,
+      "sourcePage": 3,
+      "sourceFormat": "text_adapted_to_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован. Исходная формулировка сохранена; варианты ответа составлены для поддерживаемого режима тренировки."
+    },
+    {
+      "id": "hygiene.physical-development.032",
+      "revisionId": "hygiene.physical-development.032-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Инструкция. Соотнесите нормируемые показатели размеров школьной мебели и их характеристики\n1 – дифференция\n2 – дистанция спинки\n3 – дистанция сидения\nА - Расстояние (по горизонтали) между краем крышки стола и краем сидения\nБ - расстояние (по горизонтали) от заднего края крышки стола до спинки стула\nВ - расстояние (по вертикали) от заднего края стола до сидения",
+      "explanation": "Дифференция — вертикальное расстояние, дистанции спинки и сидения — горизонтальные.",
+      "options": [
+        {
+          "id": "1",
+          "label": "1",
+          "text": "1 – В; 2 – Б; 3 – А",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "2",
+          "text": "1 – А; 2 – В; 3 – Б",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "3",
+          "text": "1 – Б; 2 – А; 3 – В",
+          "correct": false
+        },
+        {
+          "id": "4",
+          "label": "4",
+          "text": "1 – В; 2 – А; 3 – Б",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 32,
+      "sourcePage": 3,
+      "sourceFormat": "matching_adapted_to_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован. Исходная формулировка сохранена; варианты ответа составлены для поддерживаемого режима тренировки."
+    },
+    {
+      "id": "hygiene.physical-development.033",
+      "revisionId": "hygiene.physical-development.033-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Инструкция. Закончите предложение. Качественную характеристику здоровья детского населения дают путем распределения детской популяции по ________, ________",
+      "explanation": "Качественную характеристику здоровья получают распределением по группам здоровья. В источнике два пропуска с запятой, поэтому точная ожидаемая формулировка не установлена.",
+      "options": [
+        {
+          "id": "1",
+          "label": "1",
+          "text": "группам здоровья",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "2",
+          "text": "группам роста",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "3",
+          "text": "группам массы тела",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 33,
+      "sourcePage": 3,
+      "sourceFormat": "text_adapted_to_choice",
+      "scientificStatus": "needs_revision",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован. Исходная формулировка сохранена; варианты ответа составлены для поддерживаемого режима тренировки."
+    },
+    {
+      "id": "hygiene.physical-development.034",
+      "revisionId": "hygiene.physical-development.034-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Инструкция. Закончите предложение. На основе результатов медицинских осмотров детского населения выявляю признаки здоровья, дети распределяются на ________",
+      "explanation": "По комплексной оценке выделяют пять групп здоровья.",
+      "options": [
+        {
+          "id": "1",
+          "label": "1",
+          "text": "пять групп здоровья",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "2",
+          "text": "три ростовые группы",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "3",
+          "text": "две группы по массе тела",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 34,
+      "sourcePage": 3,
+      "sourceFormat": "text_adapted_to_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован. Исходная формулировка сохранена; варианты ответа составлены для поддерживаемого режима тренировки."
+    },
+    {
+      "id": "hygiene.physical-development.035",
+      "revisionId": "hygiene.physical-development.035-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Инструкция. Вставьте пропущенные слова. Под физическим развитием ДиП понимают совокупность ________ свойств организма характеризующие темпы его ________ созревания на момент обследования",
+      "explanation": "Физическое развитие характеризует морфофункциональные свойства и темп биологического созревания.",
+      "options": [
+        {
+          "id": "1",
+          "label": "1",
+          "text": "морфофункциональных; биологического",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "2",
+          "text": "биохимических; социального",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "3",
+          "text": "психологических; календарного",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 35,
+      "sourcePage": 3,
+      "sourceFormat": "text_adapted_to_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован. Исходная формулировка сохранена; варианты ответа составлены для поддерживаемого режима тренировки."
+    },
+    {
+      "id": "hygiene.physical-development.036",
+      "revisionId": "hygiene.physical-development.036-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Инструкция. Закончите предложение. Показателями, характеризующими физическое развитие ДиП на уровне популяции, являются ________ стандарты",
+      "explanation": "Региональные стандарты отражают распределение признаков в возрастно-половых группах.",
+      "options": [
+        {
+          "id": "1",
+          "label": "1",
+          "text": "региональные",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "2",
+          "text": "индивидуальные",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "3",
+          "text": "профессиональные",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 36,
+      "sourcePage": 3,
+      "sourceFormat": "text_adapted_to_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован. Исходная формулировка сохранена; варианты ответа составлены для поддерживаемого режима тренировки."
+    },
+    {
+      "id": "hygiene.physical-development.037",
+      "revisionId": "hygiene.physical-development.037-r1",
+      "subjectId": "hygiene",
+      "topicId": "hygiene-physical-development",
+      "subject": "Гигиена",
+      "topic": "Исследование физического развития детей и подростков. Методы оценки физического развития индивидуума",
+      "type": "single_choice",
+      "prompt": "Инструкция. Вставьте пропущенные слова. Физическое развитие ДиП является важнейшим показателем здоровья индивидуума и определяется количественным измерением ________, ________, ________ признаков",
+      "explanation": "Традиционно выделяют соматометрические, соматоскопические и физиометрические признаки; соматоскопические преимущественно качественные.",
+      "options": [
+        {
+          "id": "1",
+          "label": "1",
+          "text": "соматометрических, соматоскопических, физиометрических",
+          "correct": true
+        },
+        {
+          "id": "2",
+          "label": "2",
+          "text": "социальных, экономических, климатических",
+          "correct": false
+        },
+        {
+          "id": "3",
+          "label": "3",
+          "text": "генетических, иммунологических, биохимических",
+          "correct": false
+        }
+      ],
+      "sourceQuestionNumber": 37,
+      "sourcePage": 3,
+      "sourceFormat": "text_adapted_to_choice",
+      "scientificStatus": "legacy",
+      "scientificNote": "Официальный ключ на фотографиях отсутствует; ответ реконструирован. Исходная формулировка сохранена; варианты ответа составлены для поддерживаемого режима тренировки."
+    }
+  ]
+}
