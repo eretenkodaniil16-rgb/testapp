@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 59,
-  "publishedAt": "2026-12-17T18:11:00Z",
+  "contentVersion": 60,
+  "publishedAt": "2026-12-17T18:20:00.475Z",
   "packages": [
     {
       "id": "pathology-core",
@@ -1238,7 +1238,7 @@
     {
       "id": "hygiene-final-exam",
       "subjectId": "hygiene",
-      "title": "Итоговый тест",
+      "title": "Гигиена",
       "version": 1,
       "path": "/content/packages/hygiene-final-exam.v1.json",
       "questionCount": 430
