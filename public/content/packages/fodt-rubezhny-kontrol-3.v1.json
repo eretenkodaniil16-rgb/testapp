@@ -1,0 +1,6747 @@
+{
+  "schemaVersion": 1,
+  "id": "fodt-rubezhny-kontrol-3",
+  "version": 1,
+  "subject": {
+    "id": "fodt",
+    "title": "ФОДТ"
+  },
+  "sections": [
+    {
+      "id": "fodt-rubezhny-3",
+      "title": "Рубежный контроль № 3",
+      "topics": [
+        {
+          "id": "fodt-therapy",
+          "title": "Физиотерапия и медицинская аппаратура"
+        },
+        {
+          "id": "fodt-radiation",
+          "title": "Излучения и лучевая диагностика"
+        },
+        {
+          "id": "fodt-dose",
+          "title": "Ионизирующее излучение и радиационная безопасность"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "fodt.therapy.001",
+      "revisionId": "fodt.therapy.001-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "АППАРАТ ДЛЯ ПРИВАРИВАНИЯ СЕТЧАТКИ НАЗЫВАЕТСЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Офтальмокоагулятор",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Томограф",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Поток-1",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Фотоколориметр",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 1",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Офтальмокоагулятор."
+    },
+    {
+      "id": "fodt.therapy.002",
+      "revisionId": "fodt.therapy.002-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "АППАРАТ ЭЛЕКТРОТЕРАПИИ, ПРЕДНАЗНАЧЕННЫЙ ДЛЯ ЛЕЧЕБНОГО ВОЗДЕЙСТВИЯ ПОСТОЯННЫМ ТОКОМ НА ОРГАНИЗМ ЧЕЛОВЕКА (ГАЛЬВАНИЗАЦИИ), А ТАКЖЕ ДЛЯ ПРОВЕДЕНИЯ ЛЕКАРСТВЕННОГО ЭЛЕКТРОФОРЕЗА -",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Инфраруж",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "УВЧ",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Луч",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Поток",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 2",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Поток."
+    },
+    {
+      "id": "fodt.therapy.003",
+      "revisionId": "fodt.therapy.003-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "В КВАРЦЕВОЙ ЛАМПЕ «СОЛНЫШКО» (МИНИ-СОЛЯРИЙ), ОБЛАДАЮЩЕЙ МОЩНЫМ БАКТЕРИЦИДНЫМ ДЕЙСТВИЕМ, КОТОРОЕ ПОМОГАЕТ ОРГАНИЗМУ БЫСТРЕЕ СПРАВИТЬСЯ С ИНФЕЦИЕЙ, ИСПОЛЬЗУЕТСЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "КВЧ волны",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Ультрафиолетовое излучение",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Инфракрасное излучение",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Ультразвук",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 3",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Ультрафиолетовое излучение."
+    },
+    {
+      "id": "fodt.therapy.004",
+      "revisionId": "fodt.therapy.004-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "В ЛАЗЕРАХ РАБОЧЕЙ СРЕДОЙ ЯВЛЯЕТСЯ ВЕЩЕСТВО С ИНВЕРСНОЙ ЗАСЕЛЕННОСТЬЮ УРОВНЕЙ. ЭТО ОЗНАЧАЕТ, ЧТО В АТОМАХ ЭНЕРГЕТИЧЕСКИЕ УРОВНИ ЭЛЕКТРОНОВ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Верхние заняты, нижние свободны",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Нижние заняты, верхние свободны",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Заняты равномерно",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Все заняты.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 4",
+      "scientificStatus": "ambiguous",
+      "explanation": "Инверсия означает большую населённость верхнего уровня по сравнению с нижним. Полное опустошение нижнего уровня не обязательно."
+    },
+    {
+      "id": "fodt.therapy.005",
+      "revisionId": "fodt.therapy.005-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "ВОЗНИКНОВЕНИЕ ЭЛЕКТРОННОГО ПАРАМАГНИТНОГО РЕЗОНАНСА ПРЕДПОЛАГАЕТ ОБЯЗАТЕЛЬНОЕ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Отсутствие внешних полей.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Наличие диамагнитных частиц.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Действие постоянного электрического поля.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Одновременное действие постоянного и переменного магнитного поля.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 5",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Одновременное действие постоянного и переменного магнитного поля."
+    },
+    {
+      "id": "fodt.therapy.006",
+      "revisionId": "fodt.therapy.006-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "ДЕФИБРИЛЛЯТОР ВОЗДЕЙСТВУЕТ НА ПАЦИЕНТА ИМПУЛЬСОМ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Магнитным",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Ультразвуковым",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Напряжения",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Давления",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 6",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Напряжения."
+    },
+    {
+      "id": "fodt.therapy.007",
+      "revisionId": "fodt.therapy.007-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "КАКОЕ ДЕЙСТВИЕ ОКАЗЫВАЕТ НА ОРГАНИЗМ ЧЕЛОВЕКА ЭЛЕКТРОМАГНИТНОЕ ИЗЛУЧЕНИЕ КРАЙНЕ ВЫСОКИХ ЧАСТОТ (КВЧ) ?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Раздражающее.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Специфическое.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Стимулирующее.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Тепловое.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 7",
+      "scientificStatus": "ambiguous",
+      "explanation": "В PDF отмечено специфическое действие, в незавершённой попытке — тепловое. Использован ключ PDF. Эффект зависит от интенсивности и условий воздействия."
+    },
+    {
+      "id": "fodt.therapy.008",
+      "revisionId": "fodt.therapy.008-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "К ТЕРАПЕВТИЧЕСКИМ АППАРАТАМ ОТНОСЯТСЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Аудиометр.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Энцефалограф",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Реограф",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Амплипульс.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 8",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Амплипульс."
+    },
+    {
+      "id": "fodt.therapy.009",
+      "revisionId": "fodt.therapy.009-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "ЛЕЧЕБНОЕ ВОЗДЕЙСТВИЕ НА ОРГАНИЗМ СИНУСОИДАЛЬНЫМИ ПЕРЕМЕННЫМИ ТОКАМИ ЧАСТОТОЙ 5 КГЦ, МОДУЛИРОВАНННЫХ КОЛЕБАНИЯМИ НИЗКОЙ ЧАСТОТОЙ 10-150 ГЦ НАЗЫВАЕТСЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Амплипульстерапия",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Электросон",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "УВЧ терапия",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Гальванизацией.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 9",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Амплипульстерапия."
+    },
+    {
+      "id": "fodt.therapy.010",
+      "revisionId": "fodt.therapy.010-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "ЛЕЧЕБНЫЙ МЕТОД, ПРИ КОТРОМ НА ТКАНИ БОЛЬНОГО ВОЗДЕЙСТВУЮТ НЕПРЕРЫВНЫМ ИЛИ ИМПУЛЬСНЫМ ПЕРЕМЕННЫМ ЭЛЕКТРИЧЕСКИМ ПОЛЕМ ЧАСТОТОЙ 40,68 МГЦ ИЛИ 27,12 МГЦ, НАЗЫВАЕТСЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Амплипульстерапия",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "УВЧ терапия",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "СВЧ терапия",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Электросон",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 10",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — УВЧ терапия."
+    },
+    {
+      "id": "fodt.therapy.011",
+      "revisionId": "fodt.therapy.011-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "ЛЕЧЕНИЕ ГЛАУКОМЫ, ПОСРЕДСТВОМ «ПРОКАЛЫВАНИЯ» ОТВЕРСТИЙ РАЗМЕРОМ 50-100 МКМ ДЛЯ ОТТОКА ВНУТРИГЛАЗНОЙ ЖИДКОСТИ, ПРОВОДЯТ С ИСПОЛЬЗОВАНИЕМ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Электрохирургии",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Офтальмокоагулятора",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Ультразвука",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Лазера",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 11",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Лазера."
+    },
+    {
+      "id": "fodt.therapy.012",
+      "revisionId": "fodt.therapy.012-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "МЕТОД ИСПОЛЬЗОВАНИЯ ВЫСОКОЧАСТОТНОГО ЭЛЕКТРОМАГНИТНОГО ИЗЛУЧЕНИЯ (2375 МГЦ) ДЛЯ ПРОГРЕВАНИЯ БИОЛОГИЧЕСКИХ ТКАНЕЙ И ОРГАНОВ НАЗЫВАЕТСЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "КВЧ-терапия",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "СВЧ-терапия",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "дарсонвализация",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "УЗ-терапия",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 12",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — СВЧ-терапия."
+    },
+    {
+      "id": "fodt.therapy.013",
+      "revisionId": "fodt.therapy.013-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "МЕТОД ИССЛЕДОВАНИЯ ВНУТРЕННИХ ОРГАНОВ ЧЕЛОВЕКА, ОСНОВАНЫЙ НА ИЗМЕРЕНИИ ОТКЛИКА ЯДЕР АТОМОВ ВОДОРОДА НА ВОЗБУЖДЕНИЕ В ПОСТОЯННОМ МАГНИТНОМ ПОЛЕ НАЗЫВАЕТСЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Радионуклидной диагностикой",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Магниторезонансной томографией",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Электронным парамагнитным резонансом",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Рентгеновской томографией",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 13",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Магниторезонансной томографией."
+    },
+    {
+      "id": "fodt.therapy.014",
+      "revisionId": "fodt.therapy.014-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "МЕТОД ФИЗИОТЕРАПИИ, ПРИ КОТОРОМ ПРИМЕНЯЮТ НИЗКОЧАСТОТНОЕ И ПОСТОЯННОЕ МАГНИТНОЕ ПОЛЕ НАЗЫВАЕТСЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "СВЧ-терапия",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "УЗ-терапия",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Индуктотермия",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Магнитотерапия",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 14",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Магнитотерапия."
+    },
+    {
+      "id": "fodt.therapy.015",
+      "revisionId": "fodt.therapy.015-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "НАУЧНО-ПРАКТИЧЕСКАЯ ДИСЦИПЛИНА, ИЗУЧАЮЩАЯ ЛЕЧЕБНЫЕ СВОЙСТВА ФИЗИЧЕСКИХ ФАКТОРОВ И РАЗРАБАТЫВАЮЩАЯ МЕТОДЫ ИХ ПРИМЕНЕИЯ С ЛЕЧЕБНО-ПРОФИЛАКТИЧЕСКОЙ ЦЕЛЬЮ НАЗЫВАЕТСЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Физиотерапия",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Дозиметрия",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Биофизика",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Радиология",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 15",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Физиотерапия."
+    },
+    {
+      "id": "fodt.therapy.016",
+      "revisionId": "fodt.therapy.016-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "НОСИТЕЛЯМИ МАГНИТНОГО МОМЕНТА, ОБУСЛОВЛИВАЮЩИМИ ЯВЛЕНИЕ ЯДЕРНОГО МАГНИТНОГО РЕЗОНАНСА, ЯВЛЯЮТСЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Атомы.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Электроны.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Молекулы.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Ядра атомов.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 16",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Ядра атомов."
+    },
+    {
+      "id": "fodt.therapy.017",
+      "revisionId": "fodt.therapy.017-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "ОСНОВНОЕ ВОЗДЕЙСТВИЕ ТОКОВ ВЫСОКОЙ ЧАСТОТЫ НА ОРГАНИЗМ ЧЕЛОВЕКА",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Раздражающее.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Тепловое.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Стимулирующее",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Специфическое.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 17",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Тепловое."
+    },
+    {
+      "id": "fodt.therapy.018",
+      "revisionId": "fodt.therapy.018-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "ОСНОВНОЕ ДЕЙСТВИЕ ИМПУЛЬСНЫХ ТОКОВ НИЗКОЙ ЧАСТОТЫ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Раздражающее",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Тепловое",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Специфическое",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Механическое",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 18",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Раздражающее."
+    },
+    {
+      "id": "fodt.therapy.019",
+      "revisionId": "fodt.therapy.019-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "ОСНОВНЫЕ ДЕЙСТВИЯ НА ОРГАНИЗМ ЧЕЛОВЕКА МЕХАНИЧЕСКИХ ВОЛН УЛЬТРАЗВУКОВОГО ДИАПАЗОНА",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Тепловое",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Механическое",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Специфическое",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Раздражающее",
+          "correct": false
+        },
+        {
+          "id": "e",
+          "label": "Д",
+          "text": "Ионизирующее",
+          "correct": false
+        }
+      ],
+      "type": "multiple_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 19",
+      "scientificStatus": "legacy",
+      "explanation": "Помимо нагрева, ультразвук вызывает механические колебания тканей."
+    },
+    {
+      "id": "fodt.therapy.020",
+      "revisionId": "fodt.therapy.020-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "ОФТАЛЬМОКОАГУЛЯТОР – ЭТО АППАРТ ДЛЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Лечение глаукомы.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Бескровного рассечения тканей.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Уничтожения раковых клеток.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "«Приваривания» сетчатки.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 20",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — «Приваривания» сетчатки."
+    },
+    {
+      "id": "fodt.therapy.021",
+      "revisionId": "fodt.therapy.021-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "ПРИ АЭРОИОНИЗАЦИИ СПОСОБСТВУЮТ НОРМАЛИЗАЦИИ ОБМЕНА ВЕЩЕСТВ В ОРГАНИЗМЕ ЧЕЛОВЕКА, СНИЖЕНИЮ УТОМЛЯЕМОСТИ, ПОВЫШЕНИЮ СОПРОТИВЛЯЕМОСТИ ОРГАНИЗМА",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Отрицательные ионы",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Молекулы кислорода",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Положительные ионы",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Молекулы азота",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 21",
+      "scientificStatus": "ambiguous",
+      "explanation": "Учебный ключ. Утверждение в вопросе не является доказательством клинической эффективности аэроионизации."
+    },
+    {
+      "id": "fodt.therapy.022",
+      "revisionId": "fodt.therapy.022-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "ПРИ УВЧ-ТЕРАПИИ ДЕЙСТВУЮЩИМ ФАКТОРОМ ЯВЛЯЕТСЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Постоянный ток.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Электромагнитное излучение",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Синусоидальные модулированные токи.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Постоянное электрическое поле.",
+          "correct": false
+        },
+        {
+          "id": "e",
+          "label": "Д",
+          "text": "Переменное магнитное поле.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 22",
+      "scientificStatus": "ambiguous",
+      "explanation": "По ключу задания — Электромагнитное излучение."
+    },
+    {
+      "id": "fodt.therapy.023",
+      "revisionId": "fodt.therapy.023-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "ПРИ УВЧ – ТЕРАПИИ СИЛЬНЕЕ РАЗОГРЕВАЮТСЯ ТКАНИ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Содержащие большое количество ионов.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Электролиты.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Мышечные.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Диэлектрики.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 23",
+      "scientificStatus": "ambiguous",
+      "explanation": "Ключ перечня. Нагрев зависит от геометрии поля и электрических свойств тканей."
+    },
+    {
+      "id": "fodt.therapy.024",
+      "revisionId": "fodt.therapy.024-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "СВОЙСТВОМ ЛАЗЕРНОГО ИЗЛУЧЕНИЯ НЕ ЯВЛЯЕТСЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Монохроматичность",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Когерентность",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Высокая проникающая способность",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Узость пучка",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 24",
+      "scientificStatus": "legacy",
+      "explanation": "Высокая проникающая способность не является общим свойством лазеров. Глубина проникновения зависит от длины волны и среды."
+    },
+    {
+      "id": "fodt.therapy.025",
+      "revisionId": "fodt.therapy.025-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "СОЧЕТАННОЕ ВОЗДЕЙСТВИЕ НА ОРГАНИЗМ ПОСТОЯННОГО ЭЛЕКТРИЧЕСКОГО ТОКА И ВВОДИМОГО С ЕГО ПОМОЩЬЮ ЛЕКАРСТВЕННОГО ВЕЩЕСТВА НАЗЫВАЕТСЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Электрофорез",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Индуктотермия",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "СВЧ-терапия",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Гальванизация",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 25",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Электрофорез."
+    },
+    {
+      "id": "fodt.therapy.026",
+      "revisionId": "fodt.therapy.026-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "ТЕОРЕТИЧЕСКАЯ ОСНОВА ФИЗИОТЕРАПИИ: ИДЕЯ О ПРЕИМУЩЕСТВЕННОМ ЗНАЧЕНИИ НЕРВНОЙ СИСТЕМЫ В РЕГУЛИРОВАНИИ ФИЗИОЛОГИЧЕСКИХ ФУНКЦИЙ И ПРОЦЕССОВ, СОВЕРШАЮЩИХСЯ В ОРГАНИЗМЕ ЖИВОТНЫХ И ЧЕЛОВЕКА НАЗЫВАЕТСЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Принципом нервизма",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Законом Паскаля",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Законом Вебера-Фехтнера",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Принципом суперпозиции",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 26",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Принципом нервизма."
+    },
+    {
+      "id": "fodt.therapy.027",
+      "revisionId": "fodt.therapy.027-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "УСТРОЙСТВО, ПРЕОБРАЗУЮЩЕЕ ЭНЕРГИЮ НАКАЧКИ В ЭНЕРГИЮ КОГЕРЕНТНОГО, МОНОХРОМАТИЧЕСКОГО, ПОЛЯРИЗОВАННОГО И УЗКОНАПРАВЛЕННОГО ПОТОКА ИЗЛУЧЕНИЯ НАЗЫВАЕТСЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Томограф",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Коагулятор",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Фотоэлектроколориметр",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Лазер",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 27",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Лазер."
+    },
+    {
+      "id": "fodt.radiation.028",
+      "revisionId": "fodt.radiation.028-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Альфа излучение попадает внутрь организма преимущественно",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "через одежду",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "при флюорографии",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "при рентгеноскопии",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "с пищей",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 28",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — с пищей."
+    },
+    {
+      "id": "fodt.radiation.029",
+      "revisionId": "fodt.radiation.029-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Альфа излучение-это поток",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "нейтронов",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "электронов",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "электромагнитных квантов",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "ядер гелия",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 29",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — ядер гелия."
+    },
+    {
+      "id": "fodt.radiation.030",
+      "revisionId": "fodt.radiation.030-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Атомы химического элемента, имеющие в ядре одинаковое число протонов и разное число нейтронов, называются",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "изотопами",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "изохорами",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "изобарами",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "изомерами",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 30",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — изотопами."
+    },
+    {
+      "id": "fodt.radiation.031",
+      "revisionId": "fodt.radiation.031-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Атомы, ядра которых способны к радиоактивному распаду называются",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "нуклоны",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "радионуклиды",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "свободные радикалы",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "нуклеотиды",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 31",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — радионуклиды."
+    },
+    {
+      "id": "fodt.radiation.032",
+      "revisionId": "fodt.radiation.032-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Бетта-излучение - это поток",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "электронов",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "электромагнитных квантов",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "нейтронов",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "протонов",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 32",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — электронов."
+    },
+    {
+      "id": "fodt.radiation.033",
+      "revisionId": "fodt.radiation.033-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Биологические эффекты, возникающие при воздействии ионизирующего излучения, являются результатом изменений в отдельных:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "тканях",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "клетках",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "системах",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "органах",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 33",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — клетках."
+    },
+    {
+      "id": "fodt.radiation.034",
+      "revisionId": "fodt.radiation.034-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Большой ионизирующей и малой проникающей способностью обладают:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "рентгеновское излучение",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "нейтроны",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "гамма-кванты",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "альфа-частицы",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 34",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — альфа-частицы."
+    },
+    {
+      "id": "fodt.radiation.035",
+      "revisionId": "fodt.radiation.035-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "В радоновой терапии действующим фактором является излучение",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "гамма",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "бетта",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "нейтронное",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "альфа",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 35",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — альфа."
+    },
+    {
+      "id": "fodt.radiation.036",
+      "revisionId": "fodt.radiation.036-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Время, в течение которого распадается половина радиоактивных ядер, называется",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "периодом полураспада",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "постоянной распада",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "ионизационной постоянной",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "активностью",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 36",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — периодом полураспада."
+    },
+    {
+      "id": "fodt.radiation.037",
+      "revisionId": "fodt.radiation.037-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "В фоновое ионизирующее излучение вносят вклад",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "рентгеновские трубки",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "радионуклиды в земной коре",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "ускорители",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "атомные станции",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 37",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — радионуклиды в земной коре."
+    },
+    {
+      "id": "fodt.radiation.038",
+      "revisionId": "fodt.radiation.038-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Гамма излучение-это поток",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "электромагнитных квантов",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "электронов",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "нейтронов",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "протонов",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 38",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — электромагнитных квантов."
+    },
+    {
+      "id": "fodt.radiation.039",
+      "revisionId": "fodt.radiation.039-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Глубина проникновения ионизирующего излучения зависит от:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "заряда и энергии",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "сезона года",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "природы излучения и сезона года",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "времени года и плотности вещества",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 39",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — заряда и энергии."
+    },
+    {
+      "id": "fodt.radiation.040",
+      "revisionId": "fodt.radiation.040-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Диагностика заболеваний щитовидной железы проводится с использованием радиоактивного",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "бария",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "углерода",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "урана",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "йода",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 40",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — йода."
+    },
+    {
+      "id": "fodt.radiation.041",
+      "revisionId": "fodt.radiation.041-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Доза ионизирующего излучения деленная на время называется",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "поток",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "мощность",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "энергия",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "скорость",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 41",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — мощность."
+    },
+    {
+      "id": "fodt.radiation.042",
+      "revisionId": "fodt.radiation.042-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Дозиметр для измерения экспозиционной дозы излучения называется",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "детектор",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "рентгенометр",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "тонометр",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "микрометр",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 42",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — рентгенометр."
+    },
+    {
+      "id": "fodt.radiation.043",
+      "revisionId": "fodt.radiation.043-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Единица активности (Беккерель) - это одно ядерное превращение в:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "сто лет",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "миллион лет",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "секунду",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "час год",
+          "correct": false
+        },
+        {
+          "id": "e",
+          "label": "Д",
+          "text": "минуту",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 43",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — секунду."
+    },
+    {
+      "id": "fodt.radiation.044",
+      "revisionId": "fodt.radiation.044-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Единица активности радиоактивного вещества:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Джоуль",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Рентген",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Беккерель",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Грей",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 44",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Беккерель."
+    },
+    {
+      "id": "fodt.radiation.045",
+      "revisionId": "fodt.radiation.045-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Из электромагнитных излучений к ионизирующим относятся:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "видимый спектр",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "гамма-излучение",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "радиочастотный диапазон",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "инфракрасный диапазон",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 45",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — гамма-излучение."
+    },
+    {
+      "id": "fodt.radiation.046",
+      "revisionId": "fodt.radiation.046-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Ионизирующие излучения делятся на:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "корпускулярные и волновые",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "ультрафиолет",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "электромагнитные и ультрафиолет",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "инфракрасные",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 46",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — корпускулярные и волновые."
+    },
+    {
+      "id": "fodt.radiation.047",
+      "revisionId": "fodt.radiation.047-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Как соотносятся системная и внесистемная единицы измерения поглощенной дозы ионизирующего излучения 1 Гр и 1 рад?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "1 рад = 100Гр",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "1Гр = 1рад",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "1000 рад = 1Гр",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "1Гр = 100рад",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 47",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — 1Гр = 100рад."
+    },
+    {
+      "id": "fodt.radiation.048",
+      "revisionId": "fodt.radiation.048-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "К корпускулярным излучениям не относятся:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "нейтроны",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "гамма кванты",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "альфа-частицы",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "протоны",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 48",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — гамма кванты."
+    },
+    {
+      "id": "fodt.radiation.049",
+      "revisionId": "fodt.radiation.049-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "К корпускулярным излучениям относятся:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "протоны",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "бета-частицы",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "все ответы верны",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "альфа-частицы",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 49",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — все ответы верны."
+    },
+    {
+      "id": "fodt.radiation.050",
+      "revisionId": "fodt.radiation.050-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Магнитным полем не отклоняется излучение",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "альфа",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "протонное",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "рентгеновское",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "бетта",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 50",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — рентгеновское."
+    },
+    {
+      "id": "fodt.radiation.051",
+      "revisionId": "fodt.radiation.051-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Методы рентгеновской диагностики основываются на явлении (рентгеновского излучения)",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "интерференции",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "поглощения",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "дифракции",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "отражения",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 51",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — поглощения."
+    },
+    {
+      "id": "fodt.radiation.052",
+      "revisionId": "fodt.radiation.052-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Мощность дозы ионизирующего излучения - это доза деленная на",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "смещение",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "расстояние",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "время",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "энергию",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 52",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — время."
+    },
+    {
+      "id": "fodt.radiation.053",
+      "revisionId": "fodt.radiation.053-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Наиболее важным и потенциально опасным является поступление радионуклидов:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "через легкие",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "через желудочно-кишечный тракт",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "через кожу",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "при переливании крови",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 53",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — через легкие."
+    },
+    {
+      "id": "fodt.radiation.054",
+      "revisionId": "fodt.radiation.054-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Наибольшей ионизирующей способностью обладает излучение",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "видимое",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "инфракрасное",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "ультрафиолетовое",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "рентгеновское",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 54 · ФОДиТ_РК-3.pdf № 74",
+      "scientificStatus": "legacy",
+      "explanation": "Рентгеновские фотоны ионизируют вещество. Инфракрасное излучение к ионизирующему не относится."
+    },
+    {
+      "id": "fodt.radiation.055",
+      "revisionId": "fodt.radiation.055-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Основную часть дозы облучения человек в течение жизни получает за счет:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "облучения в медицинских целях",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "испытания ядерного оружия",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "естественного радиационного фона",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "профессионального облучения",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 55",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — естественного радиационного фона."
+    },
+    {
+      "id": "fodt.radiation.056",
+      "revisionId": "fodt.radiation.056-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Отношение энергии, переданной элементу облучаемого вещества, к массе этого элемента называют",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "мощностью дозы",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "экспозиционной дозой",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "интенсивностью излучения",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "поглощенной дозой",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 56",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — поглощенной дозой."
+    },
+    {
+      "id": "fodt.radiation.057",
+      "revisionId": "fodt.radiation.057-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Полностью закрытая одежда защищает от потока",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "электронов",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "альфа-частиц",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "рентгеновского излучения",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "нейтронов",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 57",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — альфа-частиц."
+    },
+    {
+      "id": "fodt.radiation.058",
+      "revisionId": "fodt.radiation.058-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Радионуклиды различаются:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "удельной активностью и плотностью",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "периодом полураспада",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "все ответы верны",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "энергией частиц",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 58",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — все ответы верны."
+    },
+    {
+      "id": "fodt.radiation.059",
+      "revisionId": "fodt.radiation.059-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Скорость распада радиоактивных ядер называется",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "активностью",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "постоянной распада",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "декрементом",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "периодом полураспада",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 59",
+      "scientificStatus": "legacy",
+      "explanation": "Активность — число распадов в единицу времени. Постоянная распада характеризует вероятность распада отдельного ядра за единицу времени."
+    },
+    {
+      "id": "fodt.radiation.060",
+      "revisionId": "fodt.radiation.060-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Слой парафина толщиной 20 см существенно замедляет поток",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "нейтронов",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "рентгеновского излучения",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "гамма-квантов",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 60",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — нейтронов."
+    },
+    {
+      "id": "fodt.radiation.061",
+      "revisionId": "fodt.radiation.061-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Способ защиты от ионизирующего излучения минимизацией продолжительности воздействия называется защитой",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "материалом",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "временем",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "эффективностью",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "активностью",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 61",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — временем."
+    },
+    {
+      "id": "fodt.radiation.062",
+      "revisionId": "fodt.radiation.062-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Тепловым излучением называют электромагнитные волны, испускаемые",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "всеми телами",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "серыми телами",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "телами, нагретыми выше нуля градусов Цельсия",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "черными телами",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 62",
+      "scientificStatus": "legacy",
+      "explanation": "Тепловое излучение возможно и ниже 0 °C. Температурная граница — абсолютный нуль."
+    },
+    {
+      "id": "fodt.radiation.063",
+      "revisionId": "fodt.radiation.063-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Труднее всего защититься от потока",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "ядер",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "электронов",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "гамма-квантов",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "протонов",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 63",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — гамма-квантов."
+    },
+    {
+      "id": "fodt.radiation.064",
+      "revisionId": "fodt.radiation.064-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Указать компоненты естественного радиационного фона:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "радон",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "все ответы верны",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "космическое излучение",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "гамма-излучение Земли",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 64",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — все ответы верны."
+    },
+    {
+      "id": "fodt.radiation.065",
+      "revisionId": "fodt.radiation.065-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Устройство для измерения доз ионизирующих излучений называется",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "протектор",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "дозиметр",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "детектор",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "ионизатор",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 65 · ФОДиТ_РК-3.pdf № 82",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — дозиметр."
+    },
+    {
+      "id": "fodt.radiation.066",
+      "revisionId": "fodt.radiation.066-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Что такое поглощенная доза облучения?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "доза облучения, накопленная в результате поглощения радиоактивных изотопов",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "количество энергии, переданной излучением веществу, на единицу его массы",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "количество радионуклидов, поступивших в организм любыми путями",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "отношение суммарного заряда частиц с электрическим зарядом одного знака в объеме воздуха к массе воздуха в этом объеме",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 66",
+      "scientificStatus": "legacy",
+      "explanation": "Поглощённая доза — переданная энергия на единицу массы, 1 Гр = 1 Дж/кг."
+    },
+    {
+      "id": "fodt.radiation.067",
+      "revisionId": "fodt.radiation.067-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "При массовой диспансеризации населения применяют метод",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "флюорографии",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "рентгеноскопии",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "томографии",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "электронографии",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 67",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — флюорографии."
+    },
+    {
+      "id": "fodt.radiation.068",
+      "revisionId": "fodt.radiation.068-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "В компьютерной томографии для получения изображения используют излучение",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "бета-излучение",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "альфа-излучение",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "рентгеновское",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "лазера",
+          "correct": false
+        },
+        {
+          "id": "e",
+          "label": "Д",
+          "text": "тепловое",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 68",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — рентгеновское."
+    },
+    {
+      "id": "fodt.radiation.069",
+      "revisionId": "fodt.radiation.069-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "В флюорографии для получения изображения используют излучение",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "тепловое",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "бета",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "альфа",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "видимое",
+          "correct": false
+        },
+        {
+          "id": "e",
+          "label": "Д",
+          "text": "рентгеновское",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 69",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — рентгеновское."
+    },
+    {
+      "id": "fodt.radiation.070",
+      "revisionId": "fodt.radiation.070-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Гамма излучение сильнее ослабляет (при одинаковой толщине слоя вещества)",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "вода",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "свинец",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "водород",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "серебро",
+          "correct": false
+        },
+        {
+          "id": "e",
+          "label": "Д",
+          "text": "фосфор",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 70",
+      "scientificStatus": "legacy",
+      "explanation": "Для обычных энергий гамма-излучения из предложенных материалов одинаковой толщины эффективнее свинец. Водородсодержащие материалы используют для замедления нейтронов."
+    },
+    {
+      "id": "fodt.radiation.071",
+      "revisionId": "fodt.radiation.071-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Глубина проникновения рентгеновского излучения в мягкие ткани организма при рентгенографических исследованиях (в см)",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "2",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "1",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "меньше 5",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "больше 50",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 71",
+      "scientificStatus": "ambiguous",
+      "explanation": "Ответ из перечня. Глубина зависит от энергии фотонов и выбранного критерия ослабления, универсальной границы нет."
+    },
+    {
+      "id": "fodt.radiation.072",
+      "revisionId": "fodt.radiation.072-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Излучение, имеющее наибольшую энергию кванта",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "рентгеновское",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "видимое",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "инфракрасное",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "ультрафиолетовое",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 72",
+      "scientificStatus": "legacy",
+      "explanation": "Энергия фотона E = hν. Из перечисленных излучений наибольшая частота у рентгеновского."
+    },
+    {
+      "id": "fodt.radiation.073",
+      "revisionId": "fodt.radiation.073-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Источником рентгеновского излучения в медицинской диагностике является рентгеновская",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "решётка",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "колба",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "трубка",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "кювета",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 73",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — трубка."
+    },
+    {
+      "id": "fodt.radiation.075",
+      "revisionId": "fodt.radiation.075-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Наибольшей устойчивостью к радиации обладает",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "костный мозг",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "кожа",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "семенники",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "хрусталик",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 75",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — кожа."
+    },
+    {
+      "id": "fodt.radiation.076",
+      "revisionId": "fodt.radiation.076-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Наименьшей устойчивостью к радиации обладает",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "костный мозг",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "почки",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "легкие",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "кожа",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 76",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — костный мозг."
+    },
+    {
+      "id": "fodt.radiation.077",
+      "revisionId": "fodt.radiation.077-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Полностью закрытая одежда защищает от потока",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "гамма-квантов",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "рентгеновского излучения",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "нейтронов",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "электронов",
+          "correct": false
+        },
+        {
+          "id": "e",
+          "label": "Д",
+          "text": "альфа-частиц",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 77",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — альфа-частиц."
+    },
+    {
+      "id": "fodt.radiation.078",
+      "revisionId": "fodt.radiation.078-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Радиоактивность — это самопроизвольный распад",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "ядер",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "протонов",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "нейтронов",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "электронов",
+          "correct": false
+        },
+        {
+          "id": "e",
+          "label": "Д",
+          "text": "молекул",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 78",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — ядер."
+    },
+    {
+      "id": "fodt.radiation.079",
+      "revisionId": "fodt.radiation.079-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Рентгеновское излучение сильнее ослабляет (при одинаковой толщине слоя вещества)",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "водород",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "серебро",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "вода",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "фосфор",
+          "correct": false
+        },
+        {
+          "id": "e",
+          "label": "Д",
+          "text": "свинец",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 79",
+      "scientificStatus": "legacy",
+      "explanation": "Для диагностических рентгеновских лучей из перечисленных материалов одинаковой толщины эффективнее свинец."
+    },
+    {
+      "id": "fodt.radiation.080",
+      "revisionId": "fodt.radiation.080-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Рентгенограмму желудка или кишечника получают, давая больному соль бария, иначе «бариевую кашу», чтобы улучшить",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "пищеварение",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "фотоэффект",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "контраст",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "самочувствие",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 80",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — контраст."
+    },
+    {
+      "id": "fodt.radiation.081",
+      "revisionId": "fodt.radiation.081-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Синоним флюорографии",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "электронография",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "флюоресценция",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "рентгенолюминесценция",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "рентгенография",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 81",
+      "scientificStatus": "ambiguous",
+      "explanation": "Вариант из перечня. Флюорография и рентгенография связаны, но не являются строгими синонимами."
+    },
+    {
+      "id": "fodt.radiation.083",
+      "revisionId": "fodt.radiation.083-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "В методе флюорографии для получения изображения используется излучение",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "альфа",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "рентгеновское",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "гамма",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "бета",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 83",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — рентгеновское."
+    },
+    {
+      "id": "fodt.radiation.084",
+      "revisionId": "fodt.radiation.084-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Величина, показывающая во сколько раз биологическое действие данного вида излучения больше, чем рентгеновского или гамма, при одинаковой поглощенной дозе, называется коэффициентом",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "поглощения",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "отражения",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "качества",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "радиации",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 84",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — качества."
+    },
+    {
+      "id": "fodt.radiation.085",
+      "revisionId": "fodt.radiation.085-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Какая биологическая ткань является радиационно-неустойчивой",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Хрящевая ткань",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Костная ткань",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Нервная ткань",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Эпителий половых желез",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 85",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Эпителий половых желез."
+    },
+    {
+      "id": "fodt.radiation.086",
+      "revisionId": "fodt.radiation.086-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Какая биологическая ткань является радиационно-неустойчивой",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Лимфоидная ткань",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Хрящевая ткань",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Нервная ткань",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Костная ткань",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 86",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Лимфоидная ткань."
+    },
+    {
+      "id": "fodt.radiation.087",
+      "revisionId": "fodt.radiation.087-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Какая биологическая ткань является радиационно-неустойчивой",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Костный мозг",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Хрящевая ткань",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Костная ткань",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Нервная ткань",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 87",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Костный мозг."
+    },
+    {
+      "id": "fodt.radiation.088",
+      "revisionId": "fodt.radiation.088-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Какая биологическая ткань является радиационно-устойчивой",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Хрящевая ткань",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Костный мозг",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Лимфоидная ткань",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Эпителий половых желез",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 88",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Хрящевая ткань."
+    },
+    {
+      "id": "fodt.radiation.089",
+      "revisionId": "fodt.radiation.089-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Какая биологическая ткань является радиационно-устойчивой",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Лимфоидная ткань",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Костная ткань",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Эпителий половых желез",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Костный мозг",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 89",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Костная ткань."
+    },
+    {
+      "id": "fodt.radiation.090",
+      "revisionId": "fodt.radiation.090-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Какая биологическая ткань является радиационно-устойчивой",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Эпителий половых желез",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Нервная ткань",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Лимфоидная ткань",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Костный мозг",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 90",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Нервная ткань."
+    },
+    {
+      "id": "fodt.radiation.091",
+      "revisionId": "fodt.radiation.091-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Коэффициент полезного действия рентгеновской трубки составляет примерно (%)",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "1",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "99",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "50",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "20",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 91",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — 1."
+    },
+    {
+      "id": "fodt.radiation.092",
+      "revisionId": "fodt.radiation.092-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Наибольшей проникающей способностью обладает излучение",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "гамма",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "ультрафиолетовое",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "ультразвуковое",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "бетта",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 92",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — гамма."
+    },
+    {
+      "id": "fodt.radiation.093",
+      "revisionId": "fodt.radiation.093-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Период полураспада радиоактивного йода, используемого для исследования щитовидной железы, составляет 8 суток. Через 16 суток после введения количество радионуклидов в организме",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "уменьшится в 4 раза",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "уменьшится в 2 раза",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "станет равным нулю",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "уменьшится в 16 раз",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 93",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — уменьшится в 4 раза."
+    },
+    {
+      "id": "fodt.radiation.094",
+      "revisionId": "fodt.radiation.094-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Поток нейтронов сильнее замедляет",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "железо",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "свинец",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "вода",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "медь",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 94",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — вода."
+    },
+    {
+      "id": "fodt.radiation.095",
+      "revisionId": "fodt.radiation.095-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Радиоактивность - это явление самопроизвольного распада",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "позитронов",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "ядер",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "нуклонов",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "протонов",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 95",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — ядер."
+    },
+    {
+      "id": "fodt.radiation.096",
+      "revisionId": "fodt.radiation.096-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Радоновая терапия или",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "нейтронная терапия",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "бетта терапия",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "альфа терапия",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "гамма терапия",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 96",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — альфа терапия."
+    },
+    {
+      "id": "fodt.radiation.097",
+      "revisionId": "fodt.radiation.097-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Рентгеновское излучение сильнее ослабляет",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "вода",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "свинец",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "воздух",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "фосфор",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 97",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — свинец."
+    },
+    {
+      "id": "fodt.radiation.098",
+      "revisionId": "fodt.radiation.098-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Рентгенограмму желудка или кишечника получают, давая больному соль бария, иначе «бариевую кашу», чтобы улучшить",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "фотоэффект",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "пищеварение",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "контраст",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "слой половинного ослабления",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 98",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — контраст."
+    },
+    {
+      "id": "fodt.radiation.099",
+      "revisionId": "fodt.radiation.099-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Рентгенодиагностика основана на свойстве рентгеновского излучения",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "проникать через биологические ткани",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "по разному отражаться от различных биологических тканей",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Вырывать электроны из вещества",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "создавать поляризацию биологических тканей",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 99",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — проникать через биологические ткани."
+    },
+    {
+      "id": "fodt.radiation.100",
+      "revisionId": "fodt.radiation.100-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Рентгенодиагностика основана на свойстве рентгеновского излучения",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "создавать ионы",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "по разному отражаться от различных биологических тканей",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "вызывать люминесценцию",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "по разному поглощаться в различных тканях",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 100",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — по разному поглощаться в различных тканях."
+    },
+    {
+      "id": "fodt.radiation.101",
+      "revisionId": "fodt.radiation.101-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Способ защиты от ионизирующего излучения",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Использование защитных материалов",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Использование ионизаторов",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Использование дозиметров",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Воздействие противоположно направленным потоком гамма-квантов",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 101",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Использование защитных материалов."
+    },
+    {
+      "id": "fodt.radiation.102",
+      "revisionId": "fodt.radiation.102-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Способ защиты от ионизирующего излучения",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Использование ионизаторов",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Воздействие противоположно направленным потоком гамма-квантов",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Использование дозиметров",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Уменьшение времени облучения",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 102",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Уменьшение времени облучения."
+    },
+    {
+      "id": "fodt.radiation.103",
+      "revisionId": "fodt.radiation.103-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Способ защиты от ионизирующего излучения",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Использование дозиметров",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Удаление от источника излучения",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Использование ионизаторов",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Воздействие противоположно направленным потоком гамма-квантов",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 103",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Удаление от источника излучения."
+    },
+    {
+      "id": "fodt.radiation.104",
+      "revisionId": "fodt.radiation.104-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Электромагнитное излучение возникает при резком торможении",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "атомов",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "протонов",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "молекул",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "нейтронов",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 104",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — протонов."
+    },
+    {
+      "id": "fodt.radiation.105",
+      "revisionId": "fodt.radiation.105-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Электромагнитное излучение возникает при резком торможении",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "атомов",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "электронов",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "молекул",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "нейтронов",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 105",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — электронов."
+    },
+    {
+      "id": "fodt.radiation.106",
+      "revisionId": "fodt.radiation.106-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Естественный радиоактивный фон в единицах мощности эквивалентной дозы примерно составляет ___ мбэр/год",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "12,5",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "125",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "1250",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 106",
+      "scientificStatus": "legacy",
+      "explanation": "125 мбэр/год — ориентир из рукописного ключа. Фон меняется в зависимости от местности и состава учитываемых источников. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.radiation.107",
+      "revisionId": "fodt.radiation.107-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Радиопротекторами называются вещества, которые ___ воздействие на организм радиоактивного излучения.",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "усиливают",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "не изменяют",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "ослабляют",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ФОДиТ_РК-3.pdf № 107",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — ослабляют. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.therapy.doc13",
+      "revisionId": "fodt.therapy.doc13-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "ОСНОВНОЕ ДЕЙСТВИЕ, КОТОРОЕ ОКАЗЫВАЮТ НА ОРГАНИЗМ ЧЕЛОВЕКА МЕХАНИЧЕСКИЕ ВОЛНЫ УЛЬТРАЗВУКОВОГО ДИАПАЗОНА",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Раздражающее",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Ионизирующее",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Тепловое",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Специфическое",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ofmdit_3.docx, снимок 13",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Тепловое."
+    },
+    {
+      "id": "fodt.therapy.doc15",
+      "revisionId": "fodt.therapy.doc15-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "МЕТОД ИСПОЛЬЗОВАНИЯ ВЫСОКОЧАСТОТНОГО МАГНИТНОГО ПОЛЯ (13,56 МГЦ) ДЛЯ ПРОГРЕВАНИЯ БИОЛОГИЧЕСКИХ ТКАНЕЙ И ОРГАНОВ НАЗЫВАЕТСЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "СВЧ-терапия",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "УЗ-терапия",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "КВЧ-терапия",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Индуктотермия",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ofmdit_3.docx, снимок 15",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Индуктотермия."
+    },
+    {
+      "id": "fodt.therapy.doc28",
+      "revisionId": "fodt.therapy.doc28-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "ПРИ ИНДУКТОТЕРМИИ ДЕЙСТВУЮЩИМ ФАКТОРОМ ЯВЛЯЕТСЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Переменное магнитное поле.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Синусоидальные модулированные токи.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Постоянный ток.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Постоянное электрическое поле.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ofmdit_3.docx, снимок 28",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Переменное магнитное поле."
+    },
+    {
+      "id": "fodt.dose.001",
+      "revisionId": "fodt.dose.001-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Укажите термин, характеризующий оценку возможного ущерба здоровью человека от хронического воздействия ионизирующего излучения произвольного состава.",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "эквивалентная доза;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "радиоактивность;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "поглощенная доза;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "коэффициент качества;",
+          "correct": false
+        },
+        {
+          "id": "e",
+          "label": "Д",
+          "text": "эффективная эквивалентная доза,",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 1",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — эффективная эквивалентная доза."
+    },
+    {
+      "id": "fodt.dose.002",
+      "revisionId": "fodt.dose.002-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Каким термином обозначается способность веществ к самопроизвольному распаду?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "ионизация;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "радиоактивность;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "кумуляция;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "дозовый эффект.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 2",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — радиоактивность."
+    },
+    {
+      "id": "fodt.dose.003",
+      "revisionId": "fodt.dose.003-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Для измерения какого параметра ионизирующих излучений предназначена единица «зиверт»? а) экспозиционная доза; б) поглощенная доза; в) эквивалентная доза; г) пороговая доза; д) эффективная доза.",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "а;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "б;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "в+д;",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "а+в.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 3",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — в+д."
+    },
+    {
+      "id": "fodt.dose.004",
+      "revisionId": "fodt.dose.004-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Гибель от какого основного фактора сопоставима с риском стохастических эффектов, используемых при обосновании ПД перс.гр.А?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "курение;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "несчастные случаи в быту;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "транспортные происшествия;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "риск производственной деятельности.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 4",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — риск производственной деятельности."
+    },
+    {
+      "id": "fodt.dose.005",
+      "revisionId": "fodt.dose.005-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Инструкция. Добавьте недостающую позицию в определение. «Облучение медицинское» которому подвергается: 1) пациенты при прохождении лечебных процедур; 2) персонал категории А во время проведения лечебных процедур; 3) лица, которые сознательно и добровольно помогают в уходе за пациентом при лечение радио фармацевтическими препаратами; 4) лица участвующие в профилактическом обследовании и медико-юридических процедурах.",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "пациенты при прохождении лечебных процедур;",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "персонал категории А во время проведения лечебных процедур;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "лица, которые сознательно и добровольно помогают в уходе за пациентом при лечение радио фармацевтическими препаратами;",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "лица участвующие в профилактическом обследовании и медико- юридических процедурах.",
+          "correct": true
+        }
+      ],
+      "type": "multiple_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 5",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — пациенты при прохождении лечебных процедур;, лица, которые сознательно и добровольно помогают в уходе за пациентом при лечение радио фармацевтическими препаратами;, лица участвующие в профилактическом обследовании и медико- юридических процедурах."
+    },
+    {
+      "id": "fodt.dose.006",
+      "revisionId": "fodt.dose.006-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Кто обязан устанавливать контрольные уровни для персонала группы А?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "центр санэпиднадзора;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "администрация предприятия;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "областная рентгенстанция.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 6",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — администрация предприятия."
+    },
+    {
+      "id": "fodt.dose.007",
+      "revisionId": "fodt.dose.007-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Перечислите виды ионизирующих излучений: а) альфа, бэта; б) СВЧ, гамма; в) гамма; г) нейтроны; д) нейтроны, СЭП, СВЧ.",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "а+б+г;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "а+в+г;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "а+б+д;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "а+в+д.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 7",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — а+в+г."
+    },
+    {
+      "id": "fodt.dose.008",
+      "revisionId": "fodt.dose.008-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Для измерения какого параметра ионизирующих излучений служит единица «грей»?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "экспозиционная доза;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "поглощенная доза;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "эквивалентная доза;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "пороговая доза.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 8",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — поглощенная доза."
+    },
+    {
+      "id": "fodt.dose.009",
+      "revisionId": "fodt.dose.009-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Рудник по добыче урановой руды — это открытый или закрытый источник ионизирующего излучения?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "закрытый;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "открытый;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "в зависимости от технологии производства.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 9",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — открытый."
+    },
+    {
+      "id": "fodt.dose.010",
+      "revisionId": "fodt.dose.010-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Опасность возникновения каких эффектов учитывается при обосновании коэффициента риска?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "нестохастических;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "ионизирующих;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "стохастических;",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "допустимых.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 10",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — стохастических."
+    },
+    {
+      "id": "fodt.dose.011",
+      "revisionId": "fodt.dose.011-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "В каких единицах измеряется эквивалентная доза: а) зиверт; б) рад; в) кюри; г) бэр; д) грей",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "а;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "а+б;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "а+в;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "а+г.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 11",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — а+г."
+    },
+    {
+      "id": "fodt.dose.012",
+      "revisionId": "fodt.dose.012-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Может ли клетка организма претерпеть онкогенную трансформацию в случае единичного акта ионизации?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "да;",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "нет;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "данные не известны.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 12",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — да."
+    },
+    {
+      "id": "fodt.dose.013",
+      "revisionId": "fodt.dose.013-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "В каких единицах измеряется радиоактивность в системе СИ? а) мг-экв радия; б) рад; в) кюри; г) беккерель; д) бэр.",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "а;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "б;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "г;",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "а+в+г.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 13",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — г."
+    },
+    {
+      "id": "fodt.dose.014",
+      "revisionId": "fodt.dose.014-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "В каких единицах измеряется мощность естественного радиационного фона (ЕРФ)?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "мкЗв/час;",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "бэр;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "грэй;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "мр/час;",
+          "correct": false
+        },
+        {
+          "id": "e",
+          "label": "Д",
+          "text": "мЗв/год.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 14",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — мкЗв/час."
+    },
+    {
+      "id": "fodt.dose.015",
+      "revisionId": "fodt.dose.015-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Какие группы эффектов полностью исключаются при воздействии ионизирующего излучения на уровне ПД?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "детерминированные;",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "стохастические;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "пороговые.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 15",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — детерминированные."
+    },
+    {
+      "id": "fodt.dose.016",
+      "revisionId": "fodt.dose.016-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Укажите основные физические характеристики любого вида ионизирующего излучения из приведенных далее: а) проникающая способность; б) поверхностная плотность заряда; в) ионизирующая способность; г) напряженность; д) знак заряда.",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "а+б;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "а+в;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "а+г;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "а+д;",
+          "correct": false
+        },
+        {
+          "id": "e",
+          "label": "Д",
+          "text": "а+в+д",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 16",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — а+в."
+    },
+    {
+      "id": "fodt.dose.017",
+      "revisionId": "fodt.dose.017-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Как называется доза ионизирующего излучения, полученная большой группой людей с момента начала до конца действия источника ионизирующего излучения?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "эквивалентная доза;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "коллективная доза;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "поглощенная доза;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "эффективная эквивалентная доза.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 17",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — коллективная доза."
+    },
+    {
+      "id": "fodt.dose.018",
+      "revisionId": "fodt.dose.018-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "У каких органов коэффициент риска стохастических эффектов больше?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "мышцы;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "гонады;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "жировая ткань;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "щитовидная железа;",
+          "correct": false
+        },
+        {
+          "id": "e",
+          "label": "Д",
+          "text": "молочная железа.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 18",
+      "scientificStatus": "ambiguous",
+      "explanation": "В перечне отмечены гонады. Если имеется в виду тканевый весовой коэффициент по МКРЗ 103, то для молочной железы он равен 0,12, а для гонад — 0,08. Вопрос не указывает редакцию рекомендаций."
+    },
+    {
+      "id": "fodt.dose.019",
+      "revisionId": "fodt.dose.019-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Какой вид ионизирующего излучения имеет наибольшую ионизирующую способность?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "альфа;",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "бета;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "нейтроны;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "гамма.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 19",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — альфа."
+    },
+    {
+      "id": "fodt.dose.020",
+      "revisionId": "fodt.dose.020-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Какие требования предъявляются к расположению рентгендиагностического кабинета?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "в изолированном здании;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "не разрешается в жилых зданиях;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "не разрешается в детских учреждениях;",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "не разрешается в жилых зданиях (кроме дентальных кабинетов);",
+          "correct": false
+        },
+        {
+          "id": "e",
+          "label": "Д",
+          "text": "разрешается над палатами беременных и детей.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 20",
+      "scientificStatus": "ambiguous",
+      "explanation": "Ответ приведён по учебному перечню и не заменяет проверку действующих санитарных правил."
+    },
+    {
+      "id": "fodt.dose.021",
+      "revisionId": "fodt.dose.021-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Укажите термин, характеризующий биологическую эффективность разных видов ионизирующего излучения:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "эквивалентная доза;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "радиоактивность;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "поглощенная доза;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "взвешивающий коэффициент излучения.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 21",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — взвешивающий коэффициент излучения."
+    },
+    {
+      "id": "fodt.dose.022",
+      "revisionId": "fodt.dose.022-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Назовите источник ионизирующего излучения, эксплуатация которого связана с распространением радиоактивных веществ в окружающую среду.",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "закрытый;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "негерметичный;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "открытый;",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "хозяйственный.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 22",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — открытый."
+    },
+    {
+      "id": "fodt.dose.023",
+      "revisionId": "fodt.dose.023-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Ионизирующее излучение – это пороговый или беспороговый фактор?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "пороговый;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "беспороговый;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "пороговый при больших уровнях;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "беспороговый для гамма-излучения.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 23",
+      "scientificStatus": "ambiguous",
+      "explanation": "Уточнение: беспороговая модель применяется к риску стохастических эффектов. У тканевых реакций есть пороги."
+    },
+    {
+      "id": "fodt.dose.024",
+      "revisionId": "fodt.dose.024-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Какой изотоп избирательно накапливается в щитовидной железе?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "кальций;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "цезий;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "иод;",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "стронций.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 24",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — иод."
+    },
+    {
+      "id": "fodt.dose.025",
+      "revisionId": "fodt.dose.025-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Какой класс нормативов является основой при расчёте допустимых уровней?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "основные дозовые пределы;",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "контрольные уровни;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "предельно допустимая доза.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 25",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — основные дозовые пределы."
+    },
+    {
+      "id": "fodt.dose.026",
+      "revisionId": "fodt.dose.026-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Укажите основные способы измерения доз, получаемых пациентами:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "с использование радиационного выхода рентгеновской трубки;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "с использованием радиометра;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "с использованием измерителя дозы на площадь (ионизационной камеры)",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 26",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — с использованием измерителя дозы на площадь (ионизационной камеры)."
+    },
+    {
+      "id": "fodt.dose.027",
+      "revisionId": "fodt.dose.027-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Какой вид ионизирующего имеет наибольшую проникающую способность?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "α-излучение;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "β-излучение;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "γ-излучение.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 27",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — γ-излучение."
+    },
+    {
+      "id": "fodt.dose.028",
+      "revisionId": "fodt.dose.028-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Как называется уровень ионизирующего излучения на поверхности Земли от природных источников космического и земного происхождения?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "естественный радиационный фон;",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "техногенно изменённый радиационный фон;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "глобальные выпадения.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 28",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — естественный радиационный фон."
+    },
+    {
+      "id": "fodt.dose.029",
+      "revisionId": "fodt.dose.029-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "В каких единицах измеряется поглощенная доза ионизирующего излучения?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "в зивертах;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "в кюри;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "в рентгенах;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "в греях;",
+          "correct": true
+        },
+        {
+          "id": "e",
+          "label": "Д",
+          "text": "Дж/кг",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 29",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — в греях."
+    },
+    {
+      "id": "fodt.dose.030",
+      "revisionId": "fodt.dose.030-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Перечислите компоненты естественного радиационного фона: а) космическое излучение; б) медицинское облучение населения; в) терригенное излучение; г) излучение от бытовых приборов.",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "а;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "а+б;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "а+в;",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "а+в+г.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 30",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — а+в."
+    },
+    {
+      "id": "fodt.dose.031",
+      "revisionId": "fodt.dose.031-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "При каком виде рентгендиагностических процедур пациент получает меньшую дозу излучения?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "при к-томаграфия;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "при рентгеноскопии;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "при рентгенографии.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 31",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — при рентгенографии."
+    },
+    {
+      "id": "fodt.dose.032",
+      "revisionId": "fodt.dose.032-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Укажите основную характеристику закрытых источников ионизирующего излучения.",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "радиоактивные вещества распространяются в окружающую среду;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "радиоактивные вещества не распространяются в окружающую среду;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "излучение не распространяется в окружающей среде;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "излучение распространяется в окружающей среде.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 32",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — радиоактивные вещества не распространяются в окружающую среду."
+    },
+    {
+      "id": "fodt.dose.033",
+      "revisionId": "fodt.dose.033-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Какое понятие лежит в основе обоснования предела дозы?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "понятие о нестохастических эффектах;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "понятие о пороговых уровнях;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "понятие о допустимом риске;",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "понятие о допустимых концентрациях.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 33",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — понятие о допустимом риске."
+    },
+    {
+      "id": "fodt.dose.034",
+      "revisionId": "fodt.dose.034-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Выберите классы нормативов, регламентирующих воздействие ионизирующих излучений на человека: а) основные дозовые пределы; б) пороговые уровни; в) критерии допустимого риска; г) допустимые уровни; д) контрольные уровни.",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "а+б+в;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "а+б+г;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "а+б+д;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "а+г.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 34",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — а+г."
+    },
+    {
+      "id": "fodt.dose.035",
+      "revisionId": "fodt.dose.035-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Каким термином обозначается свойство радиоактивных веществ вызывать патологические изменения при попадании в организм?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "ионизация;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "кумуляция;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "радиотоксичность;",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "радиоактивность.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 35",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — радиотоксичность."
+    },
+    {
+      "id": "fodt.dose.036",
+      "revisionId": "fodt.dose.036-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Для измерения какого показателя ионизирующих излучений служит единица «зиверт»: а) для измерения экспозиционной дозы; б) поглощенной дозы; в) эквивалентной дозы; г) пороговой дозы; д) эффективной эквивалентной дозы?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "а;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "б;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "в;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "в+д;",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 36",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — в+д."
+    },
+    {
+      "id": "fodt.dose.037",
+      "revisionId": "fodt.dose.037-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Какие радионуклиды определяются в объектах окружающей среды в рамках мониторинга на заключительном этапе крупной радиационной аварии:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Cs-137;",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "I-131;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Sr-90;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Na-24",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 37",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Cs-137."
+    },
+    {
+      "id": "fodt.dose.038",
+      "revisionId": "fodt.dose.038-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Кто обязан устанавливать (при необходимости) контрольные уровни для персонала группы А?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "центры государственного санитарно-эпидемиологического надзора;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "администрация предприятия;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "областная рентгенстанция.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 38",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — администрация предприятия."
+    },
+    {
+      "id": "fodt.dose.039",
+      "revisionId": "fodt.dose.039-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Как называется группа эффектов воздействия ионизирующих излучений на организм, при которых последствия не зависят от дозы излучения?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "детерминированные (нестохастические) эффекты;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "стохастические эффекты;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "стробоскопические эффекты;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "токсические эффекты.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 39",
+      "scientificStatus": "ambiguous",
+      "explanation": "Независимой от дозы считается тяжесть стохастического эффекта. Вероятность его возникновения зависит от дозы."
+    },
+    {
+      "id": "fodt.dose.040",
+      "revisionId": "fodt.dose.040-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Каким термином обозначается время, в течение которого распадается половина радиоактивного вещества в организме.",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "эффективное время;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "период полувыведения;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "период полураспада;",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "эффективный период.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 40",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — период полураспада."
+    },
+    {
+      "id": "fodt.dose.041",
+      "revisionId": "fodt.dose.041-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "К какому классу нормативов относятся ПГП, ДУА, ДОА?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "основные дозовые пределы;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "допустимые уровни;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "контрольные уровни.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 41",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — допустимые уровни."
+    },
+    {
+      "id": "fodt.dose.042",
+      "revisionId": "fodt.dose.042-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Какой путь поступления радиоактивных веществ из окружающей среды в организм человека является наиболее опасным?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "пероральный путь;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "перкутанный путь;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "ингаляционный путь;",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "парентеральный путь.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 42",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — ингаляционный путь."
+    },
+    {
+      "id": "fodt.dose.043",
+      "revisionId": "fodt.dose.043-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Какие эффекты воздействия ионизирующих излучений на организм можно отнести к детерминированным: а) злокачественные новообразования; б) генетические нарушения; в) снижение продолжительности жизни; г) лучевая болезнь; д) лучевые дерматиты.?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "а+б;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "в+г;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "г+д;",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "а+г.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 43",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — г+д."
+    },
+    {
+      "id": "fodt.dose.044",
+      "revisionId": "fodt.dose.044-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Как называется группа эффектов воздействия ионизирующих излучений на организм, при котором имеется пропорциональная зависимость «доза-эффект»?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "детерминированные;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "стохастические;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "стробоскопические;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "токсические.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 44",
+      "scientificStatus": "ambiguous",
+      "explanation": "Для стохастических эффектов речь о вероятности в линейной модели риска, а не о тяжести."
+    },
+    {
+      "id": "fodt.dose.045",
+      "revisionId": "fodt.dose.045-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Укажите основную характеристику открытых источников ионизирующих излучений.",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "радиоактивные вещества поступают в окружающую среду;",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "радиоактивные вещества не поступают в окружающую среду;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "излучение источников поступает в окружающую среду;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "излучение источника не поступает в окружающую среду.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 45",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — радиоактивные вещества поступают в окружающую среду."
+    },
+    {
+      "id": "fodt.dose.046",
+      "revisionId": "fodt.dose.046-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Величина контрольных уровней облучения для профессионалов группы А больше или меньше допустимых уровней облучения?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "больше;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "меньше;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "вопрос о соотношении контрольных и допустимых уровней не имеет ответа.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 46",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — меньше."
+    },
+    {
+      "id": "fodt.dose.047",
+      "revisionId": "fodt.dose.047-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Какие эффекты воздействия ионизирующего излучения на организм можно отнести к стохастическим: а) лучевая болезнь; б) лучевая катаракта; в) опухоли; г) генетические нарушения?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "а+б;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "а+в;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "а+г;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "б+в;",
+          "correct": false
+        },
+        {
+          "id": "e",
+          "label": "Д",
+          "text": "в+г.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 47",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — в+г."
+    },
+    {
+      "id": "fodt.dose.048",
+      "revisionId": "fodt.dose.048-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Каким, термином обозначается время, в течение которого активность изотопа в окружающей среде снижается в два раза?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "эффективное время;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "период полувыведения;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "период эффективный;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "период полураспада.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 48",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — период полураспада."
+    },
+    {
+      "id": "fodt.dose.049",
+      "revisionId": "fodt.dose.049-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Как называются уровни воздействия ионизирующего излучения, с помощью которых реализуется на практике принцип радиационной безопасности «снижение дозы облучения до возможно низкого уровня»?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "пороговые уровни облучения;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "контрольные уровни облучения;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "допустимые уровни облучения;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "предельно допустимые уровни облучения.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 49",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — контрольные уровни облучения."
+    },
+    {
+      "id": "fodt.dose.050",
+      "revisionId": "fodt.dose.050-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Какому виду облучения подвергается персонал при работе с закрытыми источниками ионизирующего излучения?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "внутреннему облучению;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "внешнему облучению;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "закрытые источники ионизирующего излучения ни при каких условиях не облучают персонал.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 50",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — внешнему облучению."
+    },
+    {
+      "id": "fodt.dose.051",
+      "revisionId": "fodt.dose.051-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Радиоактивность в системе СИ измеряется в:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "мг-экв. радия;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "в радах;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "в кюри;",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "в беккерелях;",
+          "correct": true
+        },
+        {
+          "id": "e",
+          "label": "Д",
+          "text": "в берах.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 51",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — в беккерелях."
+    },
+    {
+      "id": "fodt.dose.052",
+      "revisionId": "fodt.dose.052-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Эффективная доза – это произведение:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "поглощённой дозы на взвешивающий коэффициент излучений;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "эквивалентной дозы на взвешивающий коэффициент облучаемого органа;",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "мощности дозы излучения на время облучения.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 52",
+      "scientificStatus": "ambiguous",
+      "explanation": "Этот ответ даёт вклад одного органа. Для эффективной дозы суммируют взвешенные эквивалентные дозы по всем органам и тканям."
+    },
+    {
+      "id": "fodt.dose.053",
+      "revisionId": "fodt.dose.053-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Когда целесообразно проводить йодную профилактику в случае крупной рад аварии:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "в любое время;",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "после нескольких суток;",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "до начала выброса радиационных веществ или в первые часы",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 53",
+      "scientificStatus": "ambiguous",
+      "explanation": "Учебный ключ. Йодная профилактика проводится только по указанию уполномоченных органов."
+    },
+    {
+      "id": "fodt.dose.054",
+      "revisionId": "fodt.dose.054-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Инструкция. Укажите что из приведённого ниже лежит в основе радиационной безопасности?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "обоснование, оптимизацию, нормирование",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "нормирование, обоснование, рационализацию",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "оптимизацию, обоснование, регламентирование",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "нормирование, оптимизацию, эффективность",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 54",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — обоснование, оптимизацию, нормирование."
+    },
+    {
+      "id": "fodt.dose.055",
+      "revisionId": "fodt.dose.055-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Инструкция. Что из приведенного ниже предполагает принцип оптимизации радиационной безопасности при проведении рентгенологических исследований?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "поддержание на возможно низком уровне доз облучения пациентов при сохранении качества их обследования и лечения",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "организация единого рентгенологического отделения для стационара и поликлиники",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "проведение рентгенологического исследования по направлению лечащего врача",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "соблюдение норм радиационной безопасности",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 55",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — поддержание на возможно низком уровне доз облучения пациентов при сохранении качества их обследования и лечения."
+    },
+    {
+      "id": "fodt.dose.056",
+      "revisionId": "fodt.dose.056-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Инструкция. Укажите каким принципам РБ продиктован отказ от медицинских процедур, при которых польза, полученная пациентом, не превышает риск возможного вреда, причиненного дополнительным к естественному радиационному фону облучением?",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "обоснование",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "оптимизация",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "нормирование",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "индивидуальность",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 56",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — обоснование."
+    },
+    {
+      "id": "fodt.dose.057",
+      "revisionId": "fodt.dose.057-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Инструкция. Сопоставьте виды ИИ и их физическую природу 1 – электромагнитное излучение; 2 – поток частиц А – рентгеновские лучи Б – протоны В – α лучи Г – γ лучи",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "1 – А, Г; 2 – Б, В",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "1 – Б, В; 2 – А, Г",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 57",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — 1 – А, Г; 2 – Б, В. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.dose.058",
+      "revisionId": "fodt.dose.058-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Инструкция. Сопоставьте дозы ИИ и дозы их измерения 1 – поглощённая доза; 2 – эквивалентная доза; 3 – эффективная доза А - Зиверт Б – Рад, Грей В – Дж/кг",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "1 – А; 2 – А; 3 – Б, В",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "1 – Б, В; 2 – А; 3 – А",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 58",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — 1 – Б, В; 2 – А; 3 – А. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.dose.059",
+      "revisionId": "fodt.dose.059-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Инструкция. Перечислите за счет каких факторов формируется естественный радиационный фон",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Естественный фон формируется за счет космического излучения и излучения от естественных радионуклидов (терригенное излучение, например, радон, уран, торий в почве и стройматериалах).",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "К характеристикам поля относятся: напряжение на трубке (кВ), сила тока (мА), время экспозиции (с), общая фильтрация, размер поля облучения, фокусное расстояние.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 59",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Естественный фон формируется за счет космического излучения и излучения от естественных радионуклидов (терригенное излучение, например, радон, уран, торий в почве и стройматериалах).. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.dose.060",
+      "revisionId": "fodt.dose.060-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Инструкция. Сопоставьте дозы ИИ и их характеристики 1 – Коллективная доза; 2 – поглощенная доза; 3 – эффективная доза А – часть энергии ИИ, которая поглощена телом человека или веществом Б – величина используемая как мера риска возникновения отдаленных последствий всего тела человека и его отдельных органов и тканей с учетов их радиочувствительности В – доза ИИ, полученная большой группой людей с момента начала и до конца действия ИИ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "1 – А; 2 – Б; 3 – В",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "1 – В; 2 – А; 3 – Б",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 60",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — 1 – В; 2 – А; 3 – Б. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.dose.061",
+      "revisionId": "fodt.dose.061-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Инструкция. Сопоставьте способы расчёта эффективной дозы облучения пациента и параметры необходимые для расчета 1 – Рентгеновский аппарат оборудован проходной ионизационной камерой; 2 – рентгеновский аппарат оборудован измерителем рад. выхода А – измеренная величина дозы на площадь Б – рад выход рентгеновского излучателя В – коэффициент перехода к эффективной дозе облучения пациента... Г – значение экспозиции исследования",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "1 – А, В; 2 – Б, В, Г",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "1 – Б, В, Г; 2 – А, В",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 61",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — 1 – А, В; 2 – Б, В, Г. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.dose.062",
+      "revisionId": "fodt.dose.062-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Инструкция. Исходная информация для определения эффективной дозы облучения пациента включает характеристики поля рентгеновского исследования. Перечислите какие показатели входят в эту группу",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "К параметрам исследования относятся: вид исследования (рентгенография, рентгеноскопия, КТ), проекция (прямая, боковая и т.д.), область (локализация) исследования, количество снимков или серий.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "К характеристикам поля относятся: напряжение на трубке (кВ), сила тока (мА), время экспозиции (с), общая фильтрация, размер поля облучения, фокусное расстояние.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 62",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — К характеристикам поля относятся: напряжение на трубке (кВ), сила тока (мА), время экспозиции (с), общая фильтрация, размер поля облучения, фокусное расстояние.. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.dose.063",
+      "revisionId": "fodt.dose.063-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Инструкция. Исходная информация для определения эффективной дозы облучения пациента включает параметры рентгеновского исследования. Перечислите какие показатели входят в эту группу",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "К параметрам исследования относятся: вид исследования (рентгенография, рентгеноскопия, КТ), проекция (прямая, боковая и т.д.), область (локализация) исследования, количество снимков или серий.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Необходимо знать: пол и возраст пациента, а также его вес (массу тела) (иногда рост/телосложение) для выбора правильных коэффициентов перехода.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 63",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — К параметрам исследования относятся: вид исследования (рентгенография, рентгеноскопия, КТ), проекция (прямая, боковая и т.д.), область (локализация) исследования, количество снимков или серий.. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.dose.064",
+      "revisionId": "fodt.dose.064-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Инструкция. Исходная информация для определения эффективной дозы облучения пациента включает сведения о пациенте. Перечислите что необходимо знать",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "К характеристикам поля относятся: напряжение на трубке (кВ), сила тока (мА), время экспозиции (с), общая фильтрация, размер поля облучения, фокусное расстояние.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Необходимо знать: пол и возраст пациента, а также его вес (массу тела) (иногда рост/телосложение) для выбора правильных коэффициентов перехода.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 64",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Необходимо знать: пол и возраст пациента, а также его вес (массу тела) (иногда рост/телосложение) для выбора правильных коэффициентов перехода.. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.dose.065",
+      "revisionId": "fodt.dose.065-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-dose",
+      "topic": "Ионизирующее излучение и радиационная безопасность",
+      "prompt": "Инструкция. Сопоставьте виды источников ИИ и их основные характеристики 1 – закрытый ИИ; 2 – открытый ИИ А – радиоактивные вещества поступают в окружающую среду Б – излучение источника не поступает в окружающую среду В – радиоактивные вещества не поступают в окружающую среду Г – Излучение источника поступает в окружающую среду",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "1 – В, Г; 2 – А, Г",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "1 – А, Г; 2 – В, Г",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ionizing_radiation_questions_bank.pdf № 65",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — 1 – В, Г; 2 – А, Г. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.therapy.doc27",
+      "revisionId": "fodt.therapy.doc27-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-therapy",
+      "topic": "Физиотерапия и медицинская аппаратура",
+      "prompt": "ДЕФИБРИЛЛЯТОР ВОЗДЕЙСТВУЕТ НА ПАЦИЕНТА ИМПУЛЬСОМ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Магнитным",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Ультразвуковым",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Тока",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Силы",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ofmdit_3.docx, снимок 27",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Тока."
+    },
+    {
+      "id": "fodt.radiation.doc40",
+      "revisionId": "fodt.radiation.doc40-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-radiation",
+      "topic": "Излучения и лучевая диагностика",
+      "prompt": "Какая биологическая ткань является радиационно-устойчивой",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Лимфоидная ткань",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Нервная ткань",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Костный мозг",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "ofmdit_3.docx, снимок 40",
+      "scientificStatus": "ambiguous",
+      "explanation": "На снимке видны три варианта ответа. Выбран вариант «Нервная ткань»."
+    }
+  ]
+}
