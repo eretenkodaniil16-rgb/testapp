@@ -1,0 +1,1160 @@
+{
+  "schemaVersion": 1,
+  "id": "fodt-rubezhny-kontrol-2",
+  "version": 1,
+  "subject": {
+    "id": "fodt",
+    "title": "ФОДТ"
+  },
+  "sections": [
+    {
+      "id": "fodt-rubezhny-2",
+      "title": "Рубежный контроль № 2",
+      "topics": [
+        {
+          "id": "fodt-acoustics",
+          "title": "Акустика, ультразвук и функциональная диагностика"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "fodt.acoustics.001",
+      "revisionId": "fodt.acoustics.001-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "Скорость распространения ультразвука в некоторой среде 400 м/c. Акустический импеданс этой среды 3200 кг/м²с . Плотность этой среды в системе СИ равна",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "0,125",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "8",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "80",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "1 280 000",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "BILET_K-2_prosmotr_popytki.pdf № 1",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — 8. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.acoustics.002",
+      "revisionId": "fodt.acoustics.002-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "Установите соответствие между названием диапазона и частотой",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Инфразвук 2 МГц, Ультразвук 5 Гц",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Инфразвук 5 Гц, Ультразвук 2 МГц",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "БИЛЕТ К-2 № 2",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Инфразвук 5 Гц, Ультразвук 2 МГц. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.acoustics.003",
+      "revisionId": "fodt.acoustics.003-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "Интенсивности ультразвука, применяемого в диагностике и терапии",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "не отличаются",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "в диагностике интенсивности больше, чем в терапии",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "бывает по-разному",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "в диагностике интенсивности меньше, чем в терапии",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "BILET_K-2_prosmotr_popytki.pdf № 3",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — в диагностике интенсивности меньше, чем в терапии."
+    },
+    {
+      "id": "fodt.acoustics.004",
+      "revisionId": "fodt.acoustics.004-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "Исследование гемодинамики в медицине проводят с помощью",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "ультразвуковой доплерометрии",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "рентгеновской томографии",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "ультразвукового эхолокационного метода",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "метода Короткова",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "BILET_K-2_prosmotr_popytki.pdf № 4",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — ультразвуковой доплерометрии."
+    },
+    {
+      "id": "fodt.acoustics.005",
+      "revisionId": "fodt.acoustics.005-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "МЕТОД, НЕ ЯВЛЯЮЩИЙСЯ ЛОКАЦИОННЫМ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Эхоэнцефалография",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Ультразвуковая локация в офтальмологии",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Ультразвуковая доплерометрия",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Ультразвуковая кардиография",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "BILET_K-2_prosmotr_popytki.pdf № 5",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Ультразвуковая доплерометрия."
+    },
+    {
+      "id": "fodt.acoustics.006",
+      "revisionId": "fodt.acoustics.006-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "Появление звуков Короткова соответствует моменту измерения",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "венозного давления",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "среднего давления",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "диастолического давления",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "систолического давления",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "BILET_K-2_prosmotr_popytki.pdf № 6",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — систолического давления."
+    },
+    {
+      "id": "fodt.acoustics.007",
+      "revisionId": "fodt.acoustics.007-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "ПРЯМОЙ ПЬЕЗОЭФФЕКТ ЗАКЛЮЧАЕТСЯ В ВОЗНИКНОВЕНИИ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Механической деформации пьезоэлектрика при действии электрического поля.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Изменения объема пьезоэлектрика при действии магнитного поля.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Разрыва сплошности пьезоэлектрика.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Разности потенциалов при деформации пьезоэлектрика.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "BILET_K-2_prosmotr_popytki.pdf № 7",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Разности потенциалов при деформации пьезоэлектрика."
+    },
+    {
+      "id": "fodt.acoustics.008",
+      "revisionId": "fodt.acoustics.008-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "МЕТОДОМ ПЕРКУССИИ МОЖНО ВЫЯВИТЬ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Воспаление среднего уха",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Остроту слуха",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Воспаление легких",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Дыхательный объем",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "BILET_K-2_prosmotr_popytki.pdf № 8",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Воспаление легких."
+    },
+    {
+      "id": "fodt.acoustics.009",
+      "revisionId": "fodt.acoustics.009-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "СПИРОМЕТРИЯ – ЭТО МЕТОД",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Исследования функции внешнего дыхания.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Определения концентрации спирта",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Определения остроты слуха на пороге слышимости.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Определения коэффициента вязкости спирта",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "BILET_K-2_prosmotr_popytki.pdf № 9",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Исследования функции внешнего дыхания."
+    },
+    {
+      "id": "fodt.acoustics.010",
+      "revisionId": "fodt.acoustics.010-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "Исчезновение звуков Короткова при измерении давления соответствует",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "венозному давлению",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "среднему давлению",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "диастолическому давлению",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "систолическому давлению",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "BILET_K-2_prosmotr_popytki.pdf № 10",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — диастолическому давлению."
+    },
+    {
+      "id": "fodt.acoustics.011",
+      "revisionId": "fodt.acoustics.011-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "АРТЕРИАЛЬНОЕ ДАВЛЕНИЕ В НОРМЕ У ЧЕЛОВЕКА:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "220/100 мм.рт.ст.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "16/11 кПа",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "120/80 мм.рт.ст.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "13/4 кПа",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "BILET_K-2_prosmotr_popytki.pdf № 11",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — 120/80 мм.рт.ст."
+    },
+    {
+      "id": "fodt.acoustics.012",
+      "revisionId": "fodt.acoustics.012-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "АУДИОМЕТРИЯ – ЭТО МЕТОД ИЗМЕРЕНИЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Механической активности сердца.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Уровня громкости шума.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Спектра шума.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Остроты слуха.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "BILET_K-2_prosmotr_popytki.pdf № 12",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Остроты слуха."
+    },
+    {
+      "id": "fodt.acoustics.013",
+      "revisionId": "fodt.acoustics.013-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "УЛЬТРАЗВУК - ЭТО",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Механическая волна частотой меньше 20 кГц.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Электромагнитная волна частотой меньше 20 кГц.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Механическая волна частотой больше 20 кГц.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Электромагнитная волна частотой больше 20 кГц.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "BILET_K-2_prosmotr_popytki.pdf № 13",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Механическая волна частотой больше 20 кГц."
+    },
+    {
+      "id": "fodt.acoustics.014",
+      "revisionId": "fodt.acoustics.014-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "ПЕРКУССИЯ - ЭТО",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Графическая регистрация тонов сердца",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Графическая регистрация всех шумов организма.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Выслушивание низкочастотных колебаний, возникающих при физиологической деятельности внутренних органов.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Выслушивание звучания отдельных частей тела при их простукивании.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "BILET_K-2_prosmotr_popytki.pdf № 14",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Выслушивание звучания отдельных частей тела при их простукивании."
+    },
+    {
+      "id": "fodt.acoustics.015",
+      "revisionId": "fodt.acoustics.015-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "Возникновение звуков Короткова при измерении артериального давления обусловлено",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Ламинарным течением крови",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Турбулентным течением крови",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Эффектом Доплера",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Стационарным потоком крови",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "BILET_K-2_prosmotr_popytki.pdf № 15",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Турбулентным течением крови."
+    },
+    {
+      "id": "fodt.acoustics.0d2",
+      "revisionId": "fodt.acoustics.0d2-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "Установите соответствие между названием диапазона и частотой",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Инфразвук 15 Гц, Ультразвук 15 МГц",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Инфразвук 15 МГц, Ультразвук 15 Гц",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "2 рейтинг.docx № 2",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Инфразвук 15 Гц, Ультразвук 15 МГц. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.acoustics.d16",
+      "revisionId": "fodt.acoustics.d16-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "Установите соответствие между названием диапазона и частотой",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Инфразвук 16000 Гц, Звук 10 Гц",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Инфразвук 10 Гц, Звук 16000 Гц",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "2 рейтинг.docx № 16",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Инфразвук 10 Гц, Звук 16000 Гц. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.acoustics.d23",
+      "revisionId": "fodt.acoustics.d23-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "Установите соответствие между названием диапазона и частотой",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Звук 100 Гц, Инфразвук 2 Гц",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Звук 2 Гц, Инфразвук 100 Гц",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "2 рейтинг.docx № 23",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Звук 100 Гц, Инфразвук 2 Гц. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.acoustics.0d1",
+      "revisionId": "fodt.acoustics.0d1-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "Скорость распространения ультразвука в некотором газе 500 м/c. Акустический импеданс газа 1500 кг/(м² с). Плотность газа равна... (кг/м³) .",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "0,33",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "3",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "750000",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "30",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "2 рейтинг.docx № 1",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — 3. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.acoustics.0d5",
+      "revisionId": "fodt.acoustics.0d5-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "ЖИЗНЕННУЮ ЕМКОСТЬ ЛЕГКИХ МОЖНО ОПРЕДЕЛИТЬ МЕТОД",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Аудиометрии",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Спирометрии",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Фонокардиографии",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Электрокардиографии",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "2 рейтинг.docx № 5",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Спирометрии. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.acoustics.0d9",
+      "revisionId": "fodt.acoustics.0d9-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "ФОНОКАРДИОГРАФИЯ - ЭТО",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Измерение остроты слуха",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Графическая регистрация тонов и шумов сердца",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Измерение жизненной ёмкости лёгких",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Измерение артериального давления",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "2 рейтинг.docx № 9",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Графическая регистрация тонов и шумов сердца. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.acoustics.d12",
+      "revisionId": "fodt.acoustics.d12-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "АУСКУЛЬТАЦИЯ - ЭТО",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Выслушивание низкочастотных колебаний, возникающих при физиологической деятельности внутренних органов.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Графическая регистрация тонов и шумов сердца",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Выслушивание звучания отдельных частей тела при их простукивании.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Измерение остроты слуха",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "2 рейтинг.docx № 12",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Выслушивание низкочастотных колебаний, возникающих при физиологической деятельности внутренних органов.. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.acoustics.d13",
+      "revisionId": "fodt.acoustics.d13-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "Акустическими методами медицинской диагностики являются",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "спирометрия, тонометрия",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "перкуссия, аускультация",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "электрокардиография, реография",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "электроэнцефалография, электромиография",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "2 рейтинг.docx № 13",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — перкуссия, аускультация. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.acoustics.d14",
+      "revisionId": "fodt.acoustics.d14-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "В СОСТАВ СФИГМОМАНОМЕТРА ОБЯЗАТЕЛЬНО ВХОДИТ:",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Камертон.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Пьезоэлемент.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Манжета.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Спирометр.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "2 рейтинг.docx № 14",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Манжета.. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.acoustics.d15",
+      "revisionId": "fodt.acoustics.d15-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "УЛЬТРАЗВУКОВАЯ ЛОКАЦИЯ – ЭТО МЕТОД",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Измерения электрического сопротивления.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Регистрации биопотенциалов.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Измерения остроты слуха.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Определения размеров сред.",
+          "correct": true
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "2 рейтинг.docx № 15",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Определения размеров сред.. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.acoustics.d21",
+      "revisionId": "fodt.acoustics.d21-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "Скорость распространения ультразвука в некотором газе 300 м/с. Акустический импеданс 360 кг/м2с. Плотность газа равна",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "0,83",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "1,2",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "108000",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "12",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "2 рейтинг.docx № 21",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — 1,2. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.acoustics.d22",
+      "revisionId": "fodt.acoustics.d22-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "Методом перкуссии можно выявить",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Остроту слуха",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Дыхательный объем",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Плеврит",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Воспаление среднего уха",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "2 рейтинг.docx № 22",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Плеврит. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.acoustics.d24",
+      "revisionId": "fodt.acoustics.d24-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "Плотность жидкости 800 кг/м3. Скорость распространения ультразвука в этой жидкости 1300 м/с. Акустический импеданс",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "1040000",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "1,625",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "0,615",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "10400",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "2 рейтинг.docx № 24",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — 1040000. Варианты для тренировки добавлены к исходному заданию.",
+      "adaptedOptions": true
+    },
+    {
+      "id": "fodt.acoustics.0s4",
+      "revisionId": "fodt.acoustics.0s4-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "ОБРАТНЫЙ ПЬЕЗОЭФФЕКТ ЗАКЛЮЧАЕТСЯ В ВОЗНИКНОВЕНИИ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Изменения объема пьезоэлектрика при действии магнитного поля.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Разности потенциалов при деформации пьезоэлектрика.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Механической деформации пьезоэлектрика при действии электрического поля.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Разрыва сплошности пьезоэлектрика.",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "2 рейтинг.docx снимок 4",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Механической деформации пьезоэлектрика при действии электрического поля."
+    },
+    {
+      "id": "fodt.acoustics.0s5",
+      "revisionId": "fodt.acoustics.0s5-r1",
+      "subjectId": "fodt",
+      "subject": "ФОДТ",
+      "topicId": "fodt-acoustics",
+      "topic": "Акустика, ультразвук и функциональная диагностика",
+      "prompt": "СФИГМОМАНОМЕТР – ЭТО ПРИБОР ДЛЯ",
+      "options": [
+        {
+          "id": "a",
+          "label": "А",
+          "text": "Измерения артериального давления",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Б",
+          "text": "Определения вязкости крови.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "label": "В",
+          "text": "Определения скорости кровотока.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "label": "Г",
+          "text": "Записи пульсовой волны",
+          "correct": false
+        }
+      ],
+      "type": "single_choice",
+      "sourceRef": "2 рейтинг.docx снимок 5",
+      "scientificStatus": "legacy",
+      "explanation": "По ключу задания — Измерения артериального давления."
+    }
+  ]
+}
